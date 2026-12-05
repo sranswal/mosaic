@@ -1,0 +1,136 @@
+{
+  "available": true,
+  "fetched_at": "2026-09-19T09:34:26.357340+00:00",
+  "username": "Adamya-05",
+  "profile_url": "https://github.com/Adamya-05",
+  "name": "Adamya Agarwal",
+  "bio": null,
+  "company": null,
+  "location": null,
+  "followers": 0,
+  "public_repos": 7,
+  "created_at": "2025-01-22T08:07:03Z",
+  "repos": 6,
+  "forks": 1,
+  "languages": {
+    "Jupyter Notebook": 0.989,
+    "HTML": 0.006,
+    "CSS": 0.002,
+    "Java": 0.002,
+    "JavaScript": 0.001,
+    "Python": 0.0
+  },
+  "last_commit": "2026-06-11T10:43:37Z",
+  "notable_repos": [
+    {
+      "name": "rag-eval-framework",
+      "url": "https://github.com/Adamya-05/rag-eval-framework",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-06-11T10:43:37Z",
+      "topics": []
+    },
+    {
+      "name": "DermAssist",
+      "url": "https://github.com/Adamya-05/DermAssist",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-05-29T14:37:53Z",
+      "topics": []
+    },
+    {
+      "name": "Eco_Empower",
+      "url": "https://github.com/Adamya-05/Eco_Empower",
+      "language": "HTML",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-05-22T06:19:56Z",
+      "topics": []
+    },
+    {
+      "name": "Learn_Lift",
+      "url": "https://github.com/Adamya-05/Learn_Lift",
+      "language": "HTML",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-05-22T06:13:16Z",
+      "topics": []
+    },
+    {
+      "name": "CineVerse",
+      "url": "https://github.com/Adamya-05/CineVerse",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-05-16T12:02:26Z",
+      "topics": []
+    },
+    {
+      "name": "MADAssignment",
+      "url": "https://github.com/Adamya-05/MADAssignment",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-04-14T17:00:38Z",
+      "topics": []
+    }
+  ],
+  "all_repos": [
+    {
+      "name": "rag-eval-framework",
+      "url": "https://github.com/Adamya-05/rag-eval-framework",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-06-11T10:43:37Z",
+      "topics": []
+    },
+    {
+      "name": "DermAssist",
+      "url": "https://github.com/Adamya-05/DermAssist",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-05-29T14:37:53Z",
+      "topics": []
+    },
+    {
+      "name": "Eco_Empower",
+      "url": "https://github.com/Adamya-05/Eco_Empower",
+      "language": "HTML",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-05-22T06:19:56Z",
+      "topics": []
+    },
+    {
+      "name": "Learn_Lift",
+      "url": "https://github.com/Adamya-05/Learn_Lift",
+      "language": "HTML",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-05-22T06:13:16Z",
+      "topics": []
+    },
+    {
+      "name": "CineVerse",
+      "url": "https://github.com/Adamya-05/CineVerse",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-05-16T12:02:26Z",
+      "topics": []
+    },
+    {
+      "name": "MADAssignment",
+      "url": "https://github.com/Adamya-05/MADAssignment",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-04-14T17:00:38Z",
+      "topics": []
+    }
+  ]
+}

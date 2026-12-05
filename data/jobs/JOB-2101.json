@@ -1,0 +1,9 @@
+{
+  "job_id": "JOB-2101",
+  "title": "SDE Intern — Full-Stack",
+  "department": "Platform Engineering",
+  "location": "Gurugram · On-site",
+  "status": "Open",
+  "posted": "2026-09-15",
+  "jd_text": "SDE Intern — Full-Stack (6 months, batch of 2027)\n\nBuild features end-to-end on our recruiting platform alongside senior engineers.\n\nRequirements:\n- Strong programming fundamentals in Python or JavaScript/TypeScript; data structures and algorithms\n- Frontend with React (or Next.js); comfortable with component state and REST integration\n- Backend with FastAPI, Flask or Node.js/Express; designing simple REST APIs\n- SQL basics (PostgreSQL or MySQL) and schema design for a small app\n- Git workflow (branches, pull requests); Docker exposure is a plus\n- At least one deployed personal or academic project (GitHub link expected)\n- Clear written communication in pull requests and documentation"
+}

@@ -1,0 +1,96 @@
+{
+  "available": true,
+  "fetched_at": "2026-09-19T09:33:16.856208+00:00",
+  "username": "AURORA3243",
+  "profile_url": "https://github.com/AURORA3243",
+  "name": "ABHIRAM AK",
+  "bio": null,
+  "company": null,
+  "location": null,
+  "followers": 0,
+  "public_repos": 4,
+  "created_at": "2024-09-23T15:51:20Z",
+  "repos": 4,
+  "forks": 0,
+  "languages": {
+    "Python": 0.994,
+    "Dockerfile": 0.006
+  },
+  "last_commit": "2026-07-20T10:34:17Z",
+  "notable_repos": [
+    {
+      "name": "url-shortener",
+      "url": "https://github.com/AURORA3243/url-shortener",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-07-20T10:34:17Z",
+      "topics": []
+    },
+    {
+      "name": "system-monitor",
+      "url": "https://github.com/AURORA3243/system-monitor",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-07-02T06:53:29Z",
+      "topics": []
+    },
+    {
+      "name": "ml-api",
+      "url": "https://github.com/AURORA3243/ml-api",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-06-28T06:25:25Z",
+      "topics": []
+    },
+    {
+      "name": "cadi_ai_detection",
+      "url": "https://github.com/AURORA3243/cadi_ai_detection",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-22T07:20:52Z",
+      "topics": []
+    }
+  ],
+  "all_repos": [
+    {
+      "name": "url-shortener",
+      "url": "https://github.com/AURORA3243/url-shortener",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-07-20T10:34:17Z",
+      "topics": []
+    },
+    {
+      "name": "system-monitor",
+      "url": "https://github.com/AURORA3243/system-monitor",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-07-02T06:53:29Z",
+      "topics": []
+    },
+    {
+      "name": "ml-api",
+      "url": "https://github.com/AURORA3243/ml-api",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-06-28T06:25:25Z",
+      "topics": []
+    },
+    {
+      "name": "cadi_ai_detection",
+      "url": "https://github.com/AURORA3243/cadi_ai_detection",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-22T07:20:52Z",
+      "topics": []
+    }
+  ]
+}

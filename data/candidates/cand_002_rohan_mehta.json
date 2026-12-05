@@ -1,0 +1,178 @@
+{
+  "id": "cand_002_rohan_mehta",
+  "name": "Rohan Mehta",
+  "aliases": [
+    "Rohan M.",
+    "R. Mehta"
+  ],
+  "email": "rohan.mehta@example.com",
+  "current_title": "Software Developer Intern · M.Tech AI (NSUT)",
+  "location": "Delhi",
+  "handles": {
+    "github": "rohanmehta-dev",
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/rohan-mehta"
+  },
+  "resume": {
+    "raw_text": "Rohan Mehta\n♂phone+91-90000-00002 ✉ rohan.mehta@example.com /linkedinLinkedIn /githubGitHub\nEducation\nNetaji Subhas University of Technology (NSUT) 2024 – 2026\nM.Tech in Artificial Intelligence Delhi, India\nBipin Tripathi Kumaon Institute Of Technology (BTKIT) 2020 – 2024\nB.Tech in Computer Science and Engineering Dwarahat, Uttarakhand\nInternship\nVanguard Logistics Aug 2025 – Feb 2026\nSoftware Developer Intern (Gurugram)\n• Implemented NewClient tag feature across various dashboards for improving client segmentation visibility for\noperations teams and used Java & Spring Boot.\n• Developed a WMS filtering module to dynamically filter zone, lane, and cell data based on real-time inventory\navailability and multi-parameter query filters.\n• Built an automated Quality Check mail system by developing a standalone API integrated with Apache Airflow for\nscheduled mail dispatch, reducing manual reporting overhead.\n• Designed and implemented pagination and status-based CN filtering via query parameters, improving consignment\ntracking efficiency for logistics teams.\n• Resolved a production NPE in the receipt upload pipeline through deep root-cause analysis, documenting the RCA and\ndeploying a hotfix that restored service stability.\nCartSphere July 2023 – September 2023\nAndroid Developer (Remote)\n• Developed 3+ Android app features in Kotlin, improving user engagement by 25%.\n• Integrated Firebase for real-time synchronization, reducing data latency by 40%.\n• Led the adoption of Firebase Real-time Database/Firestore, enhancing scalability for many users.\nAcademic Projects\nCitizen Services Portal |Java, Spring Boot, Apache Kafka, PostgreSQL, OpenFeign, Docker May 2026\n• Architected an event-driven microservices system with 3 independent services (citizen-service, ekyc-service,\ndocument-service) communicating asynchronously via Apache Kafka topics.\n• Designed and implemented a full eKYC verification workflow — citizen registration → KYC initiation → Aadhaar\nOTP verification via mock UIDAI → status callback — using producer-consumer event pairs.\n• Built REST APIs for citizen registration, profile management, document fetch requests, and certificate issuance; used\nSpring Cloud OpenFeign for synchronous inter-service calls.\n• Modelled domain entities (Citizen, KycSession, DocumentRecord) with Spring Data JPA + PostgreSQL , tracking\nKYC lifecycle states (PENDING → IN PROGRESS → VERIFIED / FAILED).\nFitness Recommendation System | java, SpringBoot , JPA, Redis Feb 2026\n• Developed a secure monolithic fitness backend using Spring Boot and MySQL with JWT-based stateless\nauthentication,\n• Developed a behavior-based recommendation engine that analyzes user activity history to generate intelligent fitness\nsuggestions.\n• Optimized performance using Redis caching for faster retrieval of user activities and designed robUniSys Tech REST APIs with\nSpring Security, role-based access control, and protected endpoints.\nSemantic Question Pair Detection | python, Scikit-learn , NLTK, Gensim June 2025\n• Built a machine learning model to detect duplicate question pairs using text similarity metrics and natural language\nprocessing (NLP)..\n• Engineered features like TF-IDF vectors, cosine similarity, fuzzy matching , and word mover’s distance to\ncapture semantic similarity between question pairs.\n• Achieved 81 % model accuracy ensemble techniques XGBoost and Logistic Regression on cleaned Quora dataset.\nTechnical Skills\nLanguages: Java, Python, C++, Kotlin, HTML, CSS\nDeveloper Tools: VS Code, IntelliJ IDEA, Android Studio, Docker, Jenkins, Firebase\nFrameworks/Technologies: Spring Boot, Spring Security, JPA, Hibernate, MySQL, MongoDB, Kafka, Redis, Git, Linux\n\nLinks: https://github.com/rohanmehta-dev https://github.com/rohanmehta-dev/Duplicate-Quetion-Pair https://github.com/rohanmehta-dev/citizen-service-portal https://github.com/rohanmehta-dev/fitness-mono https://www.linkedin.com/in/rohan-mehta tel:+91-90000-00002",
+    "years_experience": 1,
+    "claimed_skills": [
+      "Java",
+      "Python",
+      "C++",
+      "Kotlin",
+      "HTML",
+      "CSS",
+      "Docker",
+      "Jenkins",
+      "Firebase",
+      "Spring Boot",
+      "Spring Security",
+      "JPA"
+    ],
+    "work_history": [
+      {
+        "company": "Vanguard Logistics",
+        "title": "Software Developer Intern",
+        "start": "2025-08",
+        "end": "2026-02",
+        "summary": "Implemented NewClient tag feature across various dashboards for improving client segmentation visibility for operations teams and used Java & Spring Boot."
+      },
+      {
+        "company": "CartSphere",
+        "title": "Android Developer",
+        "start": "2023-07",
+        "end": "2023-09",
+        "summary": "Developed 3+ Android app features in Kotlin, improving user engagement by 25%. Integrated Firebase for real-time synchronization, reducing data latency by 40%."
+      }
+    ],
+    "education": [
+      "Netaji Subhas University of Technology (NSUT) 2024 – 2026",
+      "Bipin Tripathi Kumaon Institute Of Technology (BTKIT) 2020 – 2024"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2024,
+        "role": "SDE Intern",
+        "stage_reached": "Interview",
+        "outcome": "Rejected",
+        "feedback": "Strong Java fundamentals and Spring Boot. Docker knowledge surface-level. System design shallow."
+      },
+      {
+        "year": 2025,
+        "role": "Backend Engineer I",
+        "stage_reached": "Technical Round 2",
+        "outcome": "Rejected",
+        "feedback": "Good Java and Spring Boot depth; Kotlin/Android solid. Struggled with Kubernetes questions; system design still shallow."
+      },
+      {
+        "year": 2026,
+        "role": "Backend Engineer II",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [
+      {
+        "title": "Citizen Service Portal",
+        "stack": [
+          "Java",
+          "Spring Boot",
+          "Spring Security",
+          "PostgreSQL"
+        ],
+        "description": "Role-based portal for municipal service requests with JWT auth and audit trail"
+      },
+      {
+        "title": "Duplicate Question Pair Detector",
+        "stack": [
+          "Python",
+          "scikit-learn"
+        ],
+        "description": "Quora duplicate-question classifier with TF-IDF and engineered similarity features"
+      }
+    ],
+    "recruiter_notes": [
+      "Responsive, flexible on start date after M.Tech completes",
+      "Re-applied each year; clearly motivated"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "Java",
+      "assertion": "Implemented NewClient tag feature across various dashboards for improving client segmentation visibility for operations teams and used Java & Spring Boot.",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "Spring Boot",
+      "assertion": "Implemented NewClient tag feature across various dashboards for improving client segmentation visibility for operations teams and used Java & Spring Boot.",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "Spring Security",
+      "assertion": "Developed a behavior-based recommendation engine that analyzes user activity history to generate intelligent fitness suggestions, and designed robUniSys Tech REST APIs with Spring Security, role-based access control, and protected endpoints.",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "Kotlin",
+      "assertion": "Developed 3+ Android app features in Kotlin, improving user engagement by 25%.",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "Python",
+      "assertion": "Built a machine learning model to detect duplicate question pairs using text similarity metrics and natural language processing (NLP) in the Semantic Question Pair Detection project.",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "HTML",
+      "assertion": "Not explicitly mentioned in the resume, but listed as a technical skill.",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "CSS",
+      "assertion": "Not explicitly mentioned in the resume, but listed as a technical skill.",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "Docker",
+      "assertion": "Listed as a developer tool in the Technical Skills section.",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "Jenkins",
+      "assertion": "Listed as a developer tool in the Technical Skills section.",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "Firebase",
+      "assertion": "Integrated Firebase for real-time synchronization, reducing data latency by 40%.",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "JPA",
+      "assertion": "Modelled domain entities (Citizen, KycSession, DocumentRecord) with Spring Data JPA + PostgreSQL, tracking KYC lifecycle states (PENDING → IN PROGRESS → VERIFIED / FAILED).",
+      "source": "resume"
+    },
+    {
+      "id": "c12",
+      "skill": "C++",
+      "assertion": "Lists C++ on resume",
+      "source": "resume"
+    }
+  ],
+  "resume_file": "PrashantDevshali_Java_R0328535.pdf"
+}

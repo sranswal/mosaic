@@ -1,0 +1,13 @@
+Backend Engineer II (Java)
+
+We are hiring a Backend Engineer II to build and own services on our order and fulfilment platform.
+
+Requirements:
+- 2+ years building backend services in Java with Spring Boot
+- Solid understanding of system design: scalability, caching, failure modes
+- Experience with PostgreSQL or another relational database, including schema design
+- Hands-on with Docker; Kubernetes exposure is a plus
+- Familiarity with message queues (Kafka or RabbitMQ)
+- Experience securing APIs (Spring Security, JWT/OAuth)
+- CI/CD ownership (Jenkins or GitHub Actions)
+- Comfortable with Python for scripting and data tooling

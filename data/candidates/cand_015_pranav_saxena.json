@@ -1,0 +1,138 @@
+{
+  "id": "cand_015_pranav_saxena",
+  "name": "Pranav Saxena",
+  "resume_file": "230C2030299_Aditya Singh.pdf",
+  "aliases": [
+    "Pranav S.",
+    "P. Saxena"
+  ],
+  "email": "pranav.saxena@example.com",
+  "current_title": "Frontend Developer Intern",
+  "location": "India",
+  "handles": {
+    "github": "pranavsaxena-dev",
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/pranav-saxena"
+  },
+  "resume": {
+    "raw_text": "Pranav Saxena\nB.Tech Computer Science & Engineering — 2023 – 2027\n+91-90000-00015 — pranav.saxena@example.com — LinkedIn — GitHub\nPortfolio: Portfolio — Engineering Playbook — Change Blueprint\nEducation\nBACHELOR OF TECHNOLOGY IN COMPUTER SCIENCE AND ENGINEERING 2023–2027\nCGPA: 5.8\n12th Delhi Public School Kashi CBSE / Uttar Pradesh\nStream (Science) Percentage: 74%\n10th Delhi Public School Kashi CBSE / Uttar Pradesh\nPercentage: 84%\nSkills\nProgramming Languages: C++, Python, JavaScript, SQL, HTML, CSS\nFrameworks & Libraries: React, Nuxt.js, Node.js, Matplotlib\nTesting Tools: Vitest, Jest, Cypress, Playwright\nTools & Platforms: Git, VS Code, Google Colab, Figma\nConcepts: Data Structures, API Integration, Automated Testing, AI/ML Fundamentals\nProjects\nW eb Scraper Chatbot System2025 — GitHub\nTech: Python, JavaScript, LangChain, ChromaDB, Streamlit\n•Built AI-powered web scraper chatbot using semantic search and Groq LLMs.\n•Designed multi-engine scraping architecture (BeautifulSoup, Selenium, Playwright).\n•Developed Streamlit interface for scalable information retrieval.\nF rontend Automated T esting F ramework2025 — GitHub\nTech: Nuxt.js, TypeScript, Python, Playwright, Cypress\n•Developed unit, integration, and E2E automated test suites.\n•Automated execution and reporting workflows.\n•Implemented API mocking for backend-independent testing.\nAI-Based Art Restoration and Authentication2025 — GitHub\nTech: Python, CNNs, GANs\n•Developed AI system for artwork restoration using CNN and GAN models.\n•Implemented similarity analysis to detect forged artworks.\nInternship / T raining\nVoltGrid Energy(Frontend Developer Intern)June 2025\n•Implemented automated frontend testing for Vue/Nuxt applications.\n•Used Vitest, Jest, Cypress, and Playwright for test coverage.\n•Validated API integrations and dynamic frontend components.\nAchievements & Responsibilities\n•Delegate of Finland — IIT BHU Model United Nations (2018)\n•Participated in structured debates and resolution drafting\n•Competed in various Esports tournaments\n\nLinks: https://docs.google.com/document/d/1FaYSkt71UnEUkN9qj-VPfWuHG7bbnNvkab6AkZs2_TI/edit?tab=t.0 https://docs.google.com/document/d/1obbaDBS-_snYcoXYCovy3cMlj3GdLWJsW3chrbtg8yo/edit?tab=t.0 https://docs.google.com/document/d/1yIPJtN9ICmN5H41jDzZ-ImpAZvPjcaXrLNIatESusm4/edit?tab=t.0 https://github.com/pranavsaxena-dev https://github.com/pranavsaxena-dev/AI-Based-Art-Restoration-and-Authentication- https://github.com/pranavsaxena-dev/Frontend-Automated-Testing-Framework- https://github.com/pranavsaxena-dev/Web-Scraper-Chatbot-System- https://www.linkedin.com/in/pranav-saxena",
+    "years_experience": 0.0,
+    "claimed_skills": [
+      "C++",
+      "Python",
+      "JavaScript",
+      "SQL",
+      "React",
+      "Nuxt.js",
+      "Node.js",
+      "Vitest",
+      "Jest",
+      "Cypress",
+      "Playwright",
+      "Data Structures"
+    ],
+    "work_history": [
+      {
+        "company": "VoltGrid Energy",
+        "title": "Frontend Developer Intern",
+        "start": "2025-06",
+        "end": "2025-06",
+        "summary": "Implemented automated frontend testing for Vue/Nuxt applications using Vitest, Jest, Cypress, and Playwright."
+      }
+    ],
+    "education": [
+      "Bachelor of Technology in Computer Science and Engineering, Apex University (2023-2027)",
+      "12th Delhi Public School Kashi",
+      "10th Delhi Public School Kashi"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2026,
+        "role": "SDE Intern",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [],
+    "recruiter_notes": [
+      "Apex University campus drive 2026 (batch of 2027)"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "C++",
+      "assertion": "Listed under Programming Languages in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "Python",
+      "assertion": "Used Python in the Web Scraper Chatbot System and AI-Based Art Restoration projects",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "JavaScript",
+      "assertion": "Used JavaScript in the Web Scraper Chatbot System project",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "SQL",
+      "assertion": "Listed under Programming Languages in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "React",
+      "assertion": "Listed under Frameworks & Libraries in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "Nuxt.js",
+      "assertion": "Used Nuxt.js in the Frontend Automated Testing Framework project and VoltGrid Energy internship",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "Node.js",
+      "assertion": "Listed under Frameworks & Libraries in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "Vitest",
+      "assertion": "Used Vitest for test coverage during the VoltGrid Energy Frontend Developer Intern role",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "Jest",
+      "assertion": "Used Jest for test coverage during the VoltGrid Energy Frontend Developer Intern role",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "Cypress",
+      "assertion": "Used Cypress in the Frontend Automated Testing Framework project and VoltGrid Energy internship",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "Playwright",
+      "assertion": "Used Playwright in the Web Scraper Chatbot System, Frontend Automated Testing Framework, and VoltGrid Energy internship",
+      "source": "resume"
+    },
+    {
+      "id": "c12",
+      "skill": "Data Structures",
+      "assertion": "Listed under Concepts in the skills section",
+      "source": "resume"
+    }
+  ]
+}

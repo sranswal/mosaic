@@ -1,0 +1,5 @@
+# Local / seed-time extras: `pip install -r requirements-cognee.txt` to run `seed.py cognify`.
+-r requirements.txt
+cognee[neo4j]
+pillow
+numpy

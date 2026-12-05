@@ -1,0 +1,116 @@
+{
+  "id": "cand_001_ananya_sharma",
+  "name": "Ananya Sharma",
+  "aliases": [
+    "Ananya S.",
+    "A. Sharma"
+  ],
+  "email": "ananya.sharma@example.com",
+  "current_title": "Software Engineer (AI / GenAI)",
+  "location": "Sangrur, Punjab",
+  "handles": {
+    "github": null,
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/ananya-sharma"
+  },
+  "resume": {
+    "raw_text": "Ananya\nSharma\nSOFTWARE ENGINEER\nananya.sharma@example.com\n+91-90000-00001\nSangrur, IN 100001\nhttps://www.linkedin.com\n/in/Ananya-Sharma/\nPassionate and forward-thinking Software Engineer with a strong\nfocus on Artificial Intelligence (AI), Generative AI, and Agentic AI.\nPossesses a robUniSys Tech foundation in cloud computing, virtualization,\nand automation, with a proven ability to design, build, and deploy\nintelligent and scalable solutions that align with modern enterprise\nneeds.\nExperienced in leveraging Large Language Models (LLMs) and\ncutting-edge AI architectures such as Retrieval-Augmented\nGeneration (RAG) and multi-agent systems to develop real-time,\ncontext-aware applications. Proficient in integrating OpenAI\nmodels, generating and storing embeddings, and utilizing prompt\nengineering to create adaptive and responsive AI-driven tools.\nWell-versed in deploying solutions on cloud infrastructure,\nimplementing automation workflows, and adhering to best practices\nin system performance, security, and scalability. Dedicated to\nsolving complex problems through continuous innovation and\ncommitted to delivering tangible, real-world impact through\nnext-generation AI technologies.\nPROFESSIONAL SUMMARY\nCrestwood University\nRajpura, India • 06/2024\nBachelor of Engineering\nTechnology: Computer Science\nHorizon International Public\nSchool\nPatiala, India • 08/2020\nHigh School\nEDUCATION\n9.61 GPA/CGPA•\nObject-oriented programming\nJavascript\nPython\nGIT\nHTML/CSS\nGenerative AI\nFlask API\nPrompt Engineering\nLangchain/LangGraph\nDocker\nOperating System\nNetworking\nSKILLS\nMeridian Telecom - Software Engineer\nGurgaon, India • 07/2024 - Current\nWORK HISTORY\nDesigned and developed scalable, maintainable, and\nhigh-performance software solutions by integrating emerging\ntechnologies, resulting in improved system efficiency, long-term\nstability, and enhanced capabilities.\n•\nBuilt reusable, modular components to streamline\ndevelopment across projects, while implementing effective\ndebugging and troubleshooting strategies to reduce defects and\nboost overall software reliability.\n•\nStreamlined Auto-Tech ticket workflows by leveraging\nGenerative AI, LangGraph, and Agentic AI architectures to\nenable multi-agent LLM-driven automation and autonomous,\ncontext-aware decision-making for complex, multi-step ticket\nresolution processes.\n•\nDesigned and developed a real-time dashboard for ticket\ntracking and visibility, while integrating OpenAI's GPT-4o,\nvector embeddings, and prompt engineering to automate\naccurate ticket classification and intelligent response\ngeneration, significantly reducing resolution time and manual\neffort.\n•\nDeveloped an AI-powered Employee Assistant Chatbot using\nRetrieval-Augmented Generation (RAG) architecture to support\nqueries across multiple internal applications, enhancing\nemployee self-service and reducing dependency on support\nteams.\n•\nImplemented a semantic search pipeline by generating\nembeddings with OpenAI's embedding model and storing them\nin Elasticsearch; retrieved contextually relevant information at\nquery time and combined it with GPT-4o using prompt\nengineering to deliver accurate, real-time responses.\n•\nBoosted support team efficiency by reducing manual workloads\nand average resolution times through intelligent automation.\n•\n\nMeridian Telecom - Intern\nGurgaon, India • 08/2023 - 06/2024\nCollaborated with cross-functional teams to ensure alignment\nwith business logic and compliance policies, validating\nsolutions through rigorous functional and user acceptance\ntesting.\n•\nGained hands-on experience in cloud computing and\nvirtualization, working with modern infrastructure tools to build\nsecure and scalable environments.\n•\nDeployed and managed virtual machines and cloud resources\n(e.g., compute, storage, networking), ensuring high availability\nand performance.\n•\nCreated automation scripts using Bash/Python for provisioning,\nsystem updates, and scheduled maintenance, improving\noperational efficiency.\n•\nConfigured system monitoring and alerting tools to proactively\ntrack infrastructure health and minimize downtime.\n•\nDeveloped and integrated a frontend chatbot application,\nimproving user interaction and showcasing full-stack\ndevelopment skills.\n•\n\nLinks: https://www.linkedin.com/in/ananya-sharma",
+    "years_experience": 1.5,
+    "claimed_skills": [
+      "JavaScript",
+      "Python",
+      "HTML/CSS",
+      "Generative AI",
+      "Flask API",
+      "Prompt Engineering",
+      "Langchain/LangGraph",
+      "Docker"
+    ],
+    "work_history": [
+      {
+        "company": "Meridian Telecom",
+        "title": "Software Engineer",
+        "start": "2024-07",
+        "end": null,
+        "summary": "Designed and developed scalable, maintainable, and high-performance software solutions by integrating emerging technologies, resulting in improved system efficiency, long-term stability, and enhanced capabilities."
+      },
+      {
+        "company": "Meridian Telecom",
+        "title": "Intern",
+        "start": "2023-08",
+        "end": "2024-06",
+        "summary": "Collaborated with cross-functional teams to ensure alignment with business logic and compliance policies, validating solutions through rigorous functional and user acceptance testing."
+      }
+    ],
+    "education": [
+      "Crestwood University, Rajpura, India • 06/2024, Bachelor of Engineering, Technology: Computer Science",
+      "Horizon International Public School, Patiala, India • 08/2020, High School"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2026,
+        "role": "AI Engineer",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [],
+    "recruiter_notes": [
+      "Sourced via 2026 campus outreach; first contact with the platform"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "JavaScript",
+      "assertion": "Experienced in leveraging Large Language Models (LLMs) and cutting-edge AI architectures such as Retrieval-Augmented Generation (RAG) and multi-agent systems to develop real-time, context-aware applications.",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "Python",
+      "assertion": "Created automation scripts using Bash/Python for provisioning, system updates, and scheduled maintenance, improving operational efficiency.",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "HTML/CSS",
+      "assertion": "Developed and integrated a frontend chatbot application, improving user interaction and showcasing full-stack development skills.",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "Generative AI",
+      "assertion": "Possesses a robUniSys Tech foundation in cloud computing, virtualization, and automation, with a proven ability to design, build, and deploy intelligent and scalable solutions that align with modern enterprise needs.",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "Flask API",
+      "assertion": "Designed and developed a real-time dashboard for ticket tracking and visibility, while integrating OpenAI's GPT-4o, vector embeddings, and prompt engineering to automate accurate ticket classification and intelligent response generation, significantly reducing resolution time and manual effort.",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "Prompt Engineering",
+      "assertion": "Proficient in integrating OpenAI models, generating and storing embeddings, and utilizing prompt engineering to create adaptive and responsive AI-driven tools.",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "Langchain/LangGraph",
+      "assertion": "Streamlined Auto-Tech ticket workflows by leveraging Generative AI, LangGraph, and Agentic AI architectures to enable multi-agent LLM-driven automation and autonomous, context-aware decision-making for complex, multi-step ticket resolution processes.",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "Docker",
+      "assertion": "Gained hands-on experience in cloud computing and virtualization, working with modern infrastructure tools to build secure and scalable environments.",
+      "source": "resume"
+    }
+  ],
+  "resume_file": "Damia_Kalra_Resume_Latest-3-2.pdf"
+}

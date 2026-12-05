@@ -1,0 +1,12 @@
+Senior Backend Engineer (Java)
+
+Own the architecture of high-throughput event-driven services.
+
+Requirements:
+- 5+ years of Java and Spring Boot in production
+- Deep experience with Kafka or RabbitMQ and event-driven architecture
+- Strong system design skills: partitioning, idempotency, back-pressure, observability
+- AWS experience (S3, SQS, ECS/EKS) and infrastructure-as-code
+- Redis or another caching layer at scale
+- Relational (PostgreSQL/SQL) and NoSQL data modelling
+- Mentoring engineers and leading design reviews

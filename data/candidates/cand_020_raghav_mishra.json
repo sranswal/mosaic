@@ -1,0 +1,145 @@
+{
+  "id": "cand_020_raghav_mishra",
+  "name": "Raghav Mishra",
+  "resume_file": "230C2070012_Abhinav Tripathi.pdf",
+  "aliases": [
+    "Raghav M.",
+    "R. Mishra"
+  ],
+  "email": "raghav.mishra@example.com",
+  "current_title": "AI & Software Development Intern",
+  "location": "",
+  "handles": {
+    "github": "raghavmishra-dev",
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/raghav-mishra"
+  },
+  "resume": {
+    "raw_text": "Raghav Mishra\nB.Tech — Electronics and Computer Engineering — 2027\n+91-90000-00020 — raghav.mishra@example.com — LinkedIn — GitHub\nPortfolio|Engineering Playbook|Change Blueprint\nEducation\nB.Tech in Electronics and Computer Engineering 2023 – 2027\nCGPA: 7.7 12th (CBSE): 81.8% 10th (CBSE): 88%\nSkills\nLanguages:Python, JavaScript (Node.js), C, C++, MATLAB\nAI / LLM:LangChain, OpenAI API (GPT-4o / GPT-4o-mini), Prompt Engineering, RAG, Pydantic\nF rameworks & T ools:Flask, FastAPI, Express.js, React, SQLAlchemy, Pandas, Matplotlib, Jinja2,\nGit\nDatabases:MySQL, MongoDB, SQLite\nConcepts:REST API Design, LLM Application Architecture, JWT Authentication, Agile Develop-\nment\nProjects\nNL2DB – Natural Language to Database Query SystemJune 2025 — Demo — Playbook\nTech: Python, Flask, LangChain, GPT-4o-mini, MySQL\n•Designed a 4-stage pipeline (intent parsing→dynamic table selection→schema-aware SQL gen-\neration→NL result explanation); enforced SELECT-only access and dangerous pattern detection\nacross 30+ Moodle LMS tables.\n•Implemented thread-safe session memory, dual-database architecture (MySQL + SQLAlchemy ORM),\nand a runtime LLM-driven visualization pipeline generating sandboxed matplotlib/seaborn plots from\nnatural language requests.\n•Built full bcrypt + Flask-Login authentication, 9 REST API endpoints, rotating file logging with\nresponse-time tracking, and a responsive AJAX frontend; validated end-to-end on live organizational\ndata.\nVideo Streaming Backend APIDec 2024 – Apr 2025 — GitHub\nTech: Node.js, Express.js, MongoDB, JWT, Multer, Cloudinary\n•Built a production-grade REST API with JWT access/refresh token rotation, bcrypt authentication,\nand Cloudinary-integrated media uploads via Multer.\n•Implemented watch history tracking, channel subscription management, and full user media lifecycle\ncovering core backend features of a content streaming platform.\nInternship / T raining\nSTEMROBO T echnologies(AI & Software Development Intern)June 2025 – March 2026\n•PrototypedNL2DB, an NL-to-SQL assistant on a live Moodle LMS MySQL database (30+ tables)\nusing Flask, LangChain, and GPT-4o-mini; validated end-to-end on real organizational data and\nhanded off to the senior engineering team.\n•BuiltOrangeGPT, a deterministic RAG pipeline for curriculum-aligned content generation (MCQs,\nlesson plans, worksheets) using FastAPI and GPT-4o; implemented Pydantic intent parsing and a\nSQLite curriculum index to eliminate hallucination at the retrieval layer.\n•Developed abulk outreach automation toolsupporting CSV/XLSX ingestion, Jinja2-templated\nemail personalization, dynamic field mapping, and SMTP delivery with per-recipient tracking.\n\nLinks: https://docs.google.com/document/d/118nvp4A9WxwBlv_3ilbKfDJVZ48aO6nd/edit?usp=sharing&ouid=11020+91-90+91-90000-000206772&rtpof=true&sd=true https://docs.google.com/document/d/1FNwEGFj72xmnDl4yhNzrUKMGIWAmTlgJ2UQ29yL6E8k/edit?usp=sharing https://docs.google.com/document/d/1KRO0d8ublBYYvmg6qRuupTdR2-q_PBlK/edit?rtpof=true https://docs.google.com/document/d/1KRO0d8ublBYYvmg6qRuupTdR2-q_PBlK/edit?usp=sharing&ouid=11020+91-90+91-90000-000206772&rtpof=true&sd=true https://docs.google.com/document/d/1ff8mkn2jD3ZyLoqccaYrlTjbHP_o1XLL/edit?usp=sharing&ouid=11020+91-90+91-90000-000206772&rtpof=true&sd=true https://github.com/raghavmishra-dev https://github.com/raghavmishra-dev/Backend-Project https://www.linkedin.com/in/raghav-mishra",
+    "years_experience": null,
+    "claimed_skills": [
+      "Python",
+      "JavaScript",
+      "Node.js",
+      "C++",
+      "LangChain",
+      "OpenAI API",
+      "Flask",
+      "FastAPI",
+      "Express.js",
+      "React",
+      "MySQL",
+      "MongoDB"
+    ],
+    "work_history": [
+      {
+        "company": "RoboSpark Technologies",
+        "title": "AI & Software Development Intern",
+        "start": "2025-06",
+        "end": "2026-03",
+        "summary": "Prototyped NL2DB on live Moodle LMS, built OrangeGPT deterministic RAG pipeline, and developed bulk outreach automation tool."
+      }
+    ],
+    "education": [
+      "B.Tech in Electronics and Computer Engineering 2023 – 2027"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2026,
+        "role": "AI Engineer Intern",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [
+      {
+        "title": "RAG Support Assistant",
+        "stack": [
+          "Python",
+          "LangChain",
+          "FastAPI",
+          "OpenAI API"
+        ],
+        "description": "Retrieval-augmented helpdesk bot with Pydantic-validated tool calls"
+      }
+    ],
+    "recruiter_notes": []
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "Python",
+      "assertion": "Used Python in the NL2DB project and as an AI & Software Development Intern at RoboSpark Technologies",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "JavaScript",
+      "assertion": "Listed under Languages in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "Node.js",
+      "assertion": "Used Node.js to build the Video Streaming Backend API",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "C++",
+      "assertion": "Listed under Languages in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "LangChain",
+      "assertion": "Used LangChain for the NL2DB natural language to database query system during the RoboSpark Technologies internship",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "OpenAI API",
+      "assertion": "Utilized GPT-4o-mini and GPT-4o via OpenAI API for the NL2DB and OrangeGPT projects",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "Flask",
+      "assertion": "Used Flask to develop the NL2DB system with 9 REST API endpoints",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "FastAPI",
+      "assertion": "Used FastAPI to build OrangeGPT, a deterministic RAG pipeline for curriculum-aligned content generation",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "Express.js",
+      "assertion": "Used Express.js in the Video Streaming Backend API project",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "React",
+      "assertion": "Listed under Frameworks & Tools in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "MySQL",
+      "assertion": "Implemented MySQL with SQLAlchemy ORM and a dual-database architecture for the NL2DB project",
+      "source": "resume"
+    },
+    {
+      "id": "c12",
+      "skill": "MongoDB",
+      "assertion": "Used MongoDB in the Video Streaming Backend API project",
+      "source": "resume"
+    }
+  ]
+}

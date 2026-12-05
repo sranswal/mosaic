@@ -1,0 +1,160 @@
+{
+  "id": "cand_012_ishaan_bhatia",
+  "name": "Ishaan Bhatia",
+  "resume_file": "230C2030205_Aaradhya Gupta.pdf",
+  "aliases": [
+    "Ishaan B.",
+    "I. Bhatia"
+  ],
+  "email": "ishaan.bhatia@example.com",
+  "current_title": "Co-Founder & Full-Stack Developer",
+  "location": "Gurugram",
+  "handles": {
+    "github": "ishaanbhatia-dev",
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/ishaan-bhatia"
+  },
+  "resume": {
+    "raw_text": "Ishaan Bhatia\nB.Tech Computer Science Engineering | Apex University, Gurugram\nishaan.bhatia@example.com | +91-90000-00012 | linkedin | GitHub\nProfile\nFull-stack developer and startup co-founder building end-to-end products – frontend, backend, and\nAI-driven features – across ed-tech, fintech, and agri-tech systems.\nExperience\nCo-F ounder & F ull-Stack Developer — EduBridge Aug 2026 – Present\n• Co-founded an AI-powered ed-tech platform for learning and skill assessment; secured 100+ pre-\nregistered users before launch.\n• Own full-stack architecture end-to-end – frontend, backend, and data layer – across a 4-member\nteam.\nAI Intern — CloudCrest Solutions Jun 2026 – Jul 2026\n• Built and deployed AI features into production systems serving 500+ users, spanning development,\ntesting, and code review.\nT ech Head — Grain V eda Jan 2026 – May 2026\n• Led an agri-tech traceability platform end to end, delivering dashboards and provenance workflows\nwhile managing a 10-member team.\nSoftware Engineering Intern — ConverseAI Dec 2025 – Apr 2026\n• Developed AI and backend workflows for a multilingual banking support system covering 10+ re-\ngional languages.\nSoftware Intern — ClearView Software Jun 2025 – Aug 2025\n• Shipped Flutter–Firebase features across frontend, backend, and database layers, improving app\nperformance and user experience.\nProjects\nAI Email Automation System 2026\nPython, FastAPI, PostgreSQL, REST APIs\n• Built a modular email automation pipeline with identity verification and rule-based action routing\nto handle requests reliably.\nAlgoMaitri — DSA Learning Platform 2026\nPython, JavaScript\n• Built an interactive algorithm visualizer with step-by-step execution; adopted by 100+ students.\nPrepMyEvent 2026\nJavaScript, REST APIs\n• Developed a B2B platform surfacing attendee intelligence across 1000+ events, with tiered account\nentitlements per subscription level.\nT echnical Skills\n• Languages: Python, JavaScript, SQL, C++\n• F rontend & Mobile: HTML, CSS, JavaScript, Figma, Flutter\n• Backend & APIs: FastAPI, REST APIs, PostgreSQL, Firebase, Authentication & RBAC\n• AI & Data: Pandas, NumPy, PyTorch, TensorFlow\n• T ools: Git, GitHub, Postman, Linux\nEducation\nApex University , Gurugram Aug 2023 – Jun 2027\nBachelor of Technology, Computer Science Engineering\n\nLinks: https://github.com/ishaanbhatia-dev https://www.linkedin.com/in/ishaan-bhatia",
+    "years_experience": 1.0,
+    "claimed_skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Flutter",
+      "FastAPI",
+      "PostgreSQL",
+      "Firebase",
+      "PyTorch",
+      "TensorFlow",
+      "REST APIs"
+    ],
+    "work_history": [
+      {
+        "company": "EduBridge",
+        "title": "Co-Founder & Full-Stack Developer",
+        "start": "2026-08",
+        "end": null,
+        "summary": "Co-founded an AI-powered ed-tech platform for learning and skill assessment; secured 100+ pre-registered users."
+      },
+      {
+        "company": "CloudCrest Solutions",
+        "title": "AI Intern",
+        "start": "2026-06",
+        "end": "2026-07",
+        "summary": "Built and deployed AI features into production systems serving 500+ users, spanning development and testing."
+      },
+      {
+        "company": "HarvestPure",
+        "title": "Tech Head",
+        "start": "2026-01",
+        "end": "2026-05",
+        "summary": "Led an agri-tech traceability platform end to end, delivering dashboards and provenance workflows."
+      },
+      {
+        "company": "ConverseAI",
+        "title": "Software Engineering Intern",
+        "start": "2025-12",
+        "end": "2026-04",
+        "summary": "Developed AI and backend workflows for a multilingual banking support system covering 10+ regional languages."
+      },
+      {
+        "company": "ClearView Software",
+        "title": "Software Intern",
+        "start": "2025-06",
+        "end": "2025-08",
+        "summary": "Shipped Flutter-Firebase features across frontend, backend, and database layers, improving app performance."
+      }
+    ],
+    "education": [
+      "Apex University, Gurugram - Bachelor of Technology, Computer Science Engineering (Aug 2023 – Jun 2027)"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2026,
+        "role": "SDE Intern",
+        "stage_reached": "Interview",
+        "outcome": "In Progress",
+        "feedback": "Co-founder experience shows. Good product sense and FastAPI/PostgreSQL basics. Flutter strong."
+      }
+    ],
+    "projects": [
+      {
+        "title": "VidyaMaitri Assessment Engine",
+        "stack": [
+          "Python",
+          "FastAPI",
+          "PostgreSQL"
+        ],
+        "description": "Adaptive skill-assessment backend for an ed-tech platform"
+      }
+    ],
+    "recruiter_notes": [
+      "Running a startup alongside studies; check availability"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "Python",
+      "assertion": "Built modular email automation pipeline using Python for identity verification and rule-based action routing.",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "JavaScript",
+      "assertion": "Developed an interactive algorithm visualizer with step-by-step execution using JavaScript.",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "SQL",
+      "assertion": "Listed under technical skills as a known programming language.",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "Flutter",
+      "assertion": "Shipped Flutter-Firebase features across frontend, backend, and database layers at ClearView Software.",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "FastAPI",
+      "assertion": "Used FastAPI in the AI Email Automation System project.",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "PostgreSQL",
+      "assertion": "Used PostgreSQL in the AI Email Automation System project.",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "Firebase",
+      "assertion": "Shipped Flutter-Firebase features across frontend, backend, and database layers at ClearView Software.",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "PyTorch",
+      "assertion": "Listed under AI & Data technical skills.",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "TensorFlow",
+      "assertion": "Listed under AI & Data technical skills.",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "REST APIs",
+      "assertion": "Implemented REST APIs in the AI Email Automation System project.",
+      "source": "resume"
+    }
+  ]
+}

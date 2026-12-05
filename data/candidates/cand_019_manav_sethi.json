@@ -1,0 +1,146 @@
+{
+  "id": "cand_019_manav_sethi",
+  "name": "Manav Sethi",
+  "resume_file": "230C2030434_Adamya Agarwal.pdf",
+  "aliases": [
+    "Manav S.",
+    "M. Sethi"
+  ],
+  "email": "manav.sethi@example.com",
+  "current_title": "Software Development Intern (Thesis Project)",
+  "location": "",
+  "handles": {
+    "github": "manavsethi-dev",
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/manav-sethi"
+  },
+  "resume": {
+    "raw_text": "Manav Sethi \nmanav.sethi@example.com | +91-90000-00019 | linkedin.com/in/Manav-Sethi | github.com/Manav-05 \n \nComputer Science undergraduate with hands-on experience in AI/ML pipelines, AI & Data Solution Architecture, full-stack development, \nGenerative AI, Agentic AI Automations and cloud systems. Built end-to-end ML projects covering the full model lifecycle i.e data \npreprocessing, training, evaluation, and deployment. Eager to contribute to applied AI/ML teams. \nEXPERIENCE \nSoftware Development Intern (Thesis Project) May 2025 – AugUniSys Tech 2025 \nCADCS, Apex University \n• Designed and delivered HireWise, a full-stack faculty recruitment portal end-to-end meeting all academic deadlines. \n• Architected role-based access workflows for applicants, evaluators, and administrators using Supabase (PostgreSQL) for secure auth \nand data management. \n• Built interactive evaluation dashboards with React.js and Chart.js, reducing manual shortlisting effort through automated filtering. \n• Managed version control via GitHub with clean commit history and peer code reviews throughout the project lifecycle. \nTECHNICAL SKILLS \nLanguages: Python, Java, C++, JavaScript, SQL \nAI / ML: PyTorch, Scikit-learn, Computer Vision, HuggingFace, LangChain, LLMs, RAG, Vector Stores, \nEmbeddings, Chunking, Grad-CAM, TF-IDF, ARM, CNNs. \nFrameworks: React.js, Pandas, NumPy, OpenCV, Android (Java) \nDatabases: Supabase (PostgreSQL), Firebase Firestore, ChromaDB, FAISS, SQL \nCloud and DevOps: Microsoft Azure, GitHub Actions, Firebase, Google Colab \nPROJECTS \nRAG Evaluation Framework | Multi-Config Retrieval Pipeline | GenAI Project \n• Built a modular Retrieval-Augmented Generation pipeline using LangChain, comparing 2 chunking strategies, 2 HuggingFace \nembedding models (MiniLM-L6, MPNet), and 2 vector stores (vector search) (FAISS, ChromaDB) across 8 parallel \nconfigurations. \n• Integrated Groq API (Llama 3.1 8B) as the generation layer, implemented cosine similarity-based context relevance and lexical \nfaithfulness scoring as cUniSys Techom evaluation metrics. \nPython | LangChain | HuggingFace | FAISS | ChromaDB | Groq API | Google Colab | LangGraph \nDermAssist | Multi-Modal Skin Disease Classification | Computer vision project \n• Built a segmentation-guided deep learning pipeline using U-Net on the ISIC Structured dataset, achieving approximately 87% IoU, \nintegrated Grad-CAM heatmaps for clinician-interpretable and trUniSys Techworthy AI output. \n• Managed the full ML lifecycle: data preprocessing, training, evaluation, and iterative refinement using PyTorch and OpenCV on Google \nColab. \nPyTorch | U-Net | CNNs | OpenCV | Grad-CAM | Google Colab \nCineVerse | Hybrid Movie Recommendation System | Machine Learning project \n• Processed unstructured data into actionable data and developed a hybrid recommender combining SVD collaborative filtering and TF-IDF \ncontent modelling on MovieLens Dataset. \n• Achieved RMSE 0.87 and Precision@10 of 0.74 on the test set. Built & Deployed interactive Gradio interface with genre/tag/year filtering. \nPython | scikit-learn | Pandas | TF-IDF | ARM | Gradio \nMental Wellness Android App \n• Built a feature-rich Android app (mood tracking, guided meditation, therapist booking) using Java and Firebase for real-time data, \nauthentication, and push notifications. \n• Collaborated using GitHub and maintained clean version control practices. \nJava | Firebase Auth | Firestore | Android Studio \nEDUCATION \nB.Tech CSE | Apex University 2023 – 2027 CGPA: 8.40 \nCBSE Class XII | Delhi Public School, Sec-45 2023 89% \nCBSE Class X | Delhi Public School, Sec-45 2021 93%",
+    "years_experience": 0.3,
+    "claimed_skills": [
+      "Python",
+      "Java",
+      "C++",
+      "JavaScript",
+      "SQL",
+      "PyTorch",
+      "Scikit-learn",
+      "React",
+      "Pandas",
+      "NumPy",
+      "OpenCV",
+      "Azure"
+    ],
+    "work_history": [
+      {
+        "company": "CADCS, Apex University",
+        "title": "Software Development Intern (Thesis Project)",
+        "start": "2025-05",
+        "end": "2025-08",
+        "summary": "Designed and delivered HireWise full-stack faculty recruitment portal, implemented role-based access with Supabase, built React dashboards, managed GitHub version control."
+      }
+    ],
+    "education": [
+      "B.Tech CSE, Apex University (2023–2027), CGPA: 8.40",
+      "CBSE Class XII, Delhi Public School, Sec-45 (2023), 89%",
+      "CBSE Class X, Delhi Public School, Sec-45 (2021), 93%"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2026,
+        "role": "AI/ML Intern",
+        "stage_reached": "Technical Round 1",
+        "outcome": "In Progress",
+        "feedback": "Good end-to-end ML pipeline thinking. Generative AI and agent tooling hands-on. Cloud knowledge surface-level."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Agentic Data Pipeline",
+        "stack": [
+          "Python",
+          "LangChain",
+          "AWS"
+        ],
+        "description": "LLM agents that clean, label and summarise incoming datasets"
+      }
+    ],
+    "recruiter_notes": []
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "Python",
+      "assertion": "Developed the DermAssist skin disease classification pipeline using Python, PyTorch, and OpenCV on Google Colab.",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "Java",
+      "assertion": "Built a feature‑rich Android app using Java and Firebase for real‑time data and authentication.",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "C++",
+      "assertion": "Listed C++ among programming languages in the Technical Skills section.",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "JavaScript",
+      "assertion": "Created interactive evaluation dashboards with React.js (a JavaScript library) and Chart.js.",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "SQL",
+      "assertion": "Implemented role‑based access workflows using Supabase (PostgreSQL) for secure data management.",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "PyTorch",
+      "assertion": "Managed the full ML lifecycle for DermAssist using PyTorch on Google Colab.",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "Scikit-learn",
+      "assertion": "Developed a hybrid movie recommendation system using scikit‑learn, SVD collaborative filtering and TF‑IDF.",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "React",
+      "assertion": "Built interactive evaluation dashboards with React.js for the HireWise faculty recruitment portal.",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "Pandas",
+      "assertion": "Processed unstructured data into actionable features using Pandas in the CineVerse recommendation project.",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "NumPy",
+      "assertion": "Included NumPy as a framework in the Technical Skills section.",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "OpenCV",
+      "assertion": "Utilized OpenCV for image processing and segmentation in the DermAssist computer‑vision project.",
+      "source": "resume"
+    },
+    {
+      "id": "c12",
+      "skill": "Azure",
+      "assertion": "Listed Microsoft Azure under Cloud and DevOps skills.",
+      "source": "resume"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "JOB-2107",
+  "title": "Data Science Intern",
+  "department": "Data Platform",
+  "location": "Bengaluru · Remote",
+  "status": "Open",
+  "posted": "2026-09-11",
+  "jd_text": "Data Science Intern (6 months)\n\nAnalyse hiring-funnel data and build the first predictive models.\n\nRequirements:\n- Python with Pandas, NumPy and scikit-learn\n- SQL for analysis on PostgreSQL\n- Statistics fundamentals; A/B test reading; regression and classification\n- Data visualisation (Matplotlib, Seaborn or Plotly) and clear reporting\n- Jupyter notebooks with reproducible analysis on GitHub\n- Bonus: PyTorch/TensorFlow, or R"
+}

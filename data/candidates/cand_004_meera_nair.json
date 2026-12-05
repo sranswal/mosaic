@@ -1,0 +1,158 @@
+{
+  "id": "cand_004_meera_nair",
+  "name": "Meera Nair",
+  "aliases": [
+    "Meera N.",
+    "M. Nair"
+  ],
+  "email": "meera.nair@example.com",
+  "current_title": "Associate Product Manager / Product Owner",
+  "location": "Noida, India",
+  "handles": {
+    "github": null,
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/meera-nair"
+  },
+  "resume": {
+    "raw_text": "Meera Nair \nAssociate Product Manager / Product Owner | 5+ Years in Fintech Software Engineering | Product \nDelivery \nNoida, India | meera.nair@example.com | +91-90000-00004 | linkedin.com/in/uma-Meera \n \n \nProfessional Summary \n \nTechnical Product Management professional with 5 years of experience spanning software engineering, project delivery, \nand stakeholder management within enterprise and banking technology environments. Experienced in translating \nbusiness requirements into technical solutions, driving cross-functional collaboration, managing product enhancements, \nand delivering large-scale platform initiatives. Strong background in Agile delivery, product lifecycle management, \nenterprise application migration, and cUniSys Techomer-focused solution development.\n \nCore Competencies \n \n• Product Roadmap Planning • Agile and Scrum Methodology • Requirement Gathering \n• Stakeholder Communication • User Story Writing • Cross-functional Collaboration \n• Product Feature Delivery • Technical Documentation • Business Analysis and Reporting \n• Product Roadmap Support • Sprint Planning & Execution • Product Requirements Gathering \n• JIRA, Confluence, SQL • Java, REST APIs, PostgreSQL \n \n \nWork Experience \nTechnical Project Manager / Product Delivery Lead | Kestrel Solutions Sept 2025 - Present \nFintech Product Platform | Java, Spring Boot, PostgreSQL, AWS, Clojure Script, Tapestry \n• Collaborated with Business Analysts and stakeholders to gather, analyse, and translate business \nrequirements into detailed technical specifications for fund management features including fund categories, \ninvestment proposals, and client portfolios. \n• Participated actively in Agile sprint ceremonies including sprint planning, backlog grooming, and \nretrospectives within a cross-functional team of 8-9 members. \n• Improved application performance by optimizing database queries and introducing caching strategies, \nreducing response times by 40%. \n• Translate business requirements into actionable user stories and development tasks, ensuring alignment \nbetween business objectives and technical implementation. \n• Lead sprint planning, backlog refinement, daily stand-ups, sprint reviews, and retrospectives across cross-\nfunctional teams. \n• Established delivery tracking dashboards and reporting frameworks, improving visibility of project progress and \nreducing delivery delays by 20%. \n• Partner with client leadership teams to prioritize features, manage dependencies, and mitigate delivery \nrisks. \n• Drive requirement clarification workshops and facilitate communication between technical and business \nstakeholders. \n \nSoftware Engineer | Oct 2022 – Sep 2025 \n• • Developed and enhanced enterprise web applications using Java, Apache Tapestry, Hibernate, and \nPostgreSQL. \n• Designed and implemented REST APIs supporting integration with third-party platforms and business \nsystems. \nDesigned and developed interactive business intelligence reports using code-driven frameworks, enabling \nstakeholders to make data-informed investment decisions across multiple fund categories. \n• Built end-to-end client onboarding journeys using Clojure Script, improving the user experience for financial \nproduct enrolment workflows. \n• Developed automated email notification systems for client-facing communication, improving engagement and \nreducing manual follow-up by product and operations teams. \n• Improved application performance by optimizing database queries and introducing caching strategies, \nreducing response times by 40%. \n \n• Engineered configurable workflow automation features that streamlined product operations and reduced \nmanual processing time for fund management processes. \n \n \nSoftware Engineer | GlobalTech Consulting (Client: Pacific Bank) Jan 2020 - Aug 2022 \nEnterprise Fintech - Payment Orchestration Layer | Java, Spring, PostgreSQL, AWS, Tapestry \n• Contributed to the development of a Payment Orchestration Layer for HSBC Philippines, handling end-toend \npayment lifecycle management including SWIFT message translation (CAMT, PAC formats) for international \ntransactions. \n• Built and maintained features for automated message translation between payment systems (AMH to HUB to \nGMO), ensuring accurate routing and status communication for successful and failed payment transactions. \n• Collaborated directly with client stakeholders and Business Analysts to gather requirements for report \ndevelopment and new payment features, translating business needs into technical solutions. \n• Delivered multiple production reports and features supporting payment operations and compliance \nmonitoring for enterprise banking clients. \n• Participated in requirement walkthroughs with BA teams to ensure feature alignment with HSBC business \nrules and regulatory requirements. \n• Worked within a cross-functional Agile team of 10-12 members, contributing to sprint planning and feature \ndelivery in a high-stakes enterprise banking environment. \n \nEducation \nMaster of Computer Applications (MCA) - Chandigarh \nUniversity 2024 | CGPA: 8.4 \nBachelor of Computer Applications (BCA) - Chhatrapati Sahuji Maharaj \nUniversity \n \n2020 | CGPA: 7.4 \n \n \n \n \nTechnical Skills and Tools \n \nPM and Product Tools Jira, Confluence, Notion, Excel (Advanced) \nProgramming Java, Spring Boot, Microservices, Clojure Script, Tapestry \nDatabases PostgreSQL, SQL \nDevOps and Version \nControl \nGit, Bitbucket, AWS \nTesting and API Postman, REST APIs \nMethodologies Agile, Scrum, Sprint Planning, Backlog Grooming, Requirement Gathering \n \nCertifications and Professional Development \n• Professional Scrum Product Owner (PSPO) - In Progress (Scrum.org) \n• Agile and Scrum - Practical experience through enterprise-level sprint delivery at GlobalTech Consulting and Kane \nSolutions \n \n \nKey Highlights \n• Delivered enterprise payment orchestration features for HSBC Philippines handling international SWIFT \ntransactions across 5+ message formats. \n• Collaborated with BA teams to translate complex financial business requirements into delivered product \nfeatures across two Fintech organizations. \n• Built interactive client-facing business reports and workflows used in production for fund management \noperations. \n• Consistently worked in Agile environments contributing to sprint planning, requirement gathering, and \ncrossfunctional delivery across teams of 8-12 members. \n\nLinks: https://www.linkedin.com/in/meera-nair",
+    "years_experience": 5.0,
+    "claimed_skills": [
+      "Product Roadmap Planning",
+      "Agile and Scrum Methodology",
+      "Requirement Gathering",
+      "Stakeholder Communication",
+      "User Story Writing",
+      "Cross-functional Collaboration",
+      "Product Feature Delivery",
+      "Technical Documentation",
+      "Business Analysis and Reporting",
+      "SQL",
+      "Java",
+      "REST APIs"
+    ],
+    "work_history": [
+      {
+        "company": "Kestrel Solutions",
+        "title": "Technical Project Manager / Product Delivery Lead",
+        "start": "2025-09",
+        "end": null,
+        "summary": "Collaborated with Business Analysts and stakeholders to gather, analyse, and translate business requirements into detailed technical specifications for fund management features including fund categories, investment proposals, and client por…"
+      },
+      {
+        "company": "Kestrel Solutions",
+        "title": "Software Engineer",
+        "start": "2022-10",
+        "end": "2025-09",
+        "summary": "Developed and enhanced enterprise web applications using Java, Apache Tapestry, Hibernate, and PostgreSQL."
+      },
+      {
+        "company": "GlobalTech Consulting (Client: Pacific Bank)",
+        "title": "Software Engineer",
+        "start": "2020-01",
+        "end": "2022-08",
+        "summary": "Contributed to the development of a Payment Orchestration Layer for HSBC Philippines, handling end-to-end payment lifecycle management including SWIFT message translation (CAMT, PAC formats) for international transactions."
+      }
+    ],
+    "education": [
+      "Master of Computer Applications (MCA) - Chandigarh University 2024",
+      "Bachelor of Computer Applications (BCA) - Chhatrapati Sahuji Maharaj University 2020"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2025,
+        "role": "Product Owner",
+        "stage_reached": "Interview",
+        "outcome": "Rejected",
+        "feedback": "Strong stakeholder communication and JIRA/Agile depth. SQL solid. Limited hands-on product roadmap ownership."
+      },
+      {
+        "year": 2026,
+        "role": "Associate Product Manager",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [],
+    "recruiter_notes": [
+      "Moved from engineering to delivery lead in 2025; open to APM band"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "Product Roadmap Planning",
+      "assertion": "5+ years of experience spanning software engineering, project delivery, and stakeholder management within enterprise and banking technology environments.",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "Agile and Scrum Methodology",
+      "assertion": "Experienced in Agile delivery, product lifecycle management, enterprise application migration, and cUniSys Techomer-focused solution development.",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "Requirement Gathering",
+      "assertion": "Collaborated with Business Analysts and stakeholders to gather, analyse, and translate business requirements into detailed technical specifications.",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "Stakeholder Communication",
+      "assertion": "Partner with client leadership teams to prioritize features, manage dependencies, and mitigate delivery risks.",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "User Story Writing",
+      "assertion": "Translate business requirements into actionable user stories and development tasks, ensuring alignment between business objectives and technical implementation.",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "Cross-functional Collaboration",
+      "assertion": "Collaborated with Business Analysts and stakeholders to gather, analyse, and translate business requirements into detailed technical specifications.",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "Product Feature Delivery",
+      "assertion": "Delivered multiple production reports and features supporting payment operations and compliance monitoring for enterprise banking clients.",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "Technical Documentation",
+      "assertion": "Improved application performance by optimizing database queries and introducing caching strategies, reducing response times by 40%.",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "Business Analysis and Reporting",
+      "assertion": "Delivered enterprise payment orchestration features for HSBC Philippines handling international SWIFT transactions across 5+ message formats.",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "SQL",
+      "assertion": "Improved application performance by optimizing database queries and introducing caching strategies, reducing response times by 40%.",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "Java",
+      "assertion": "Developed and enhanced enterprise web applications using Java, Apache Tapestry, Hibernate, and PostgreSQL.",
+      "source": "resume"
+    },
+    {
+      "id": "c12",
+      "skill": "REST APIs",
+      "assertion": "Designed and implemented REST APIs supporting integration with third-party platforms and business systems.",
+      "source": "resume"
+    }
+  ],
+  "resume_file": "Uma_Kanaujia_Resume.pdf"
+}

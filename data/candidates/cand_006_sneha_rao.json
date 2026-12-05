@@ -1,0 +1,181 @@
+{
+  "id": "cand_006_sneha_rao",
+  "name": "Sneha Rao",
+  "aliases": [
+    "Sneha R.",
+    "S. Rao"
+  ],
+  "email": "sneha.rao@example.com",
+  "current_title": "Software Engineer",
+  "location": "Gurugram",
+  "handles": {
+    "github": null,
+    "leetcode": null,
+    "linkedin_url": null
+  },
+  "resume": {
+    "raw_text": "Sneha Rao\nć sneha.rao@example.com | Ħ +91-90000-00006\nSummary\nResults-driven Software Engineer with 7+ years of experience designing and delivering scalable backend systems and\nAPIs. Expertise in Java, Spring Boot, microservices, and cloud technologies, with hands-on experience in improving sys-\ntem performance and reliability. Strong collaborator who enjoys solving complex problems and building robUniSys Tech software\nsolutions.\nSkills\nLanguages & Framework: Java, SQL, NoSQL, SpringBoot, Hibernate\nTechnologies & Tools: AWS(S3, SQS), RabbitMQ, Redis, Kafka, Spring, Spring Security, Spring Cloud, Mockito, JPA,\nJIRA, Confluence, Git, Cursor\nWork Experience\nEuroTel Digital Lab, Grurugram June 2024 - Present\nSoftware Engineer - 2\n• Designed and implemented new backend features for a microservices-based platform, contributing to production re-\nleases and ensuring adherence to coding and security standards.\n• Rdesigned a critical microservice responsible for centralized platform capabilities, refactoring application logic and\ndatabase schema to improve response time and overall service efficiency.\n• Conducted peer code reviews and increased unit test coverage using Mockito,leveraged Cursor to support product de-\nvelopment and debugging, Collaborated with cross-functional teams and stakeholders to drive end-to-end development\nwhile ensuring high code quality across releases.\n• SpringBoot, Spring Security, Mockito, S3, Kafka, NoSQL, Microservices, Redis\nMeridian Telecom, Gurugram December 2021 - June 2024\nSoftware Engineer\n• Built an internal quotation generation platform from scratch for the Pre-Sales team, enabling accurate and automated\npricing based on cUniSys Techomer requirements.Implemented batch processing to ingest large CSV datasets into the database,\nsignificantly improving data onboarding efficiency.\n• Improved performance and maintainability of a legacy application by identifying root causes and redesigning database\nrelationships.\n• Developed integration and component-level test cases to ensure production stability.\n• Java, SpringBoot, MongoDb, PostgreSQL, Liquibase, Redis\nEnterprise Systems India, Gurugram April 2021 - Nov 2021\nApplication Developer\n• Provided backend support and maintenance for enterprise applications, resolving production issues and ensuring sys-\ntem stability.\nFinMetrics Solutions Pvt Ltd, Gurugram December 2018 - April 2021\nSoftware Engineer\n• Developed and maintained RESTful APIs to support core business workflows and integrations.\n• Refactored an internal document-processing tool to extract text from searchable PDFs, improving performance by\noptimizing threading and processing logic.\n• Enhanced code quality and maintainability by applying best practices throughout the development lifecycle.\n• Core Java, SpringBoot, MongoDb, PostgreSQL, Liquibase, Redis, SQS, S3, AWS\nCertification\n• AWS Certified Cloud Practitioner\nEducation\nB.T .K.I.T (Uttarakhand Technical University)\nB.T ech. in Electronics and Communication Engineering",
+    "years_experience": 7.0,
+    "claimed_skills": [
+      "Java",
+      "SQL",
+      "NoSQL",
+      "Spring Boot",
+      "Hibernate",
+      "AWS",
+      "RabbitMQ",
+      "Redis",
+      "Kafka",
+      "Spring",
+      "Spring Security",
+      "Spring Cloud"
+    ],
+    "work_history": [
+      {
+        "company": "EuroTel Digital Lab",
+        "title": "Software Engineer",
+        "start": "2024-06",
+        "end": null,
+        "summary": "Designed and implemented new backend features for a microservices-based platform, contributing to production releases and ensuring adherence to coding and security standards."
+      },
+      {
+        "company": "Meridian Telecom",
+        "title": "Software Engineer",
+        "start": "2021-12",
+        "end": "2024-06",
+        "summary": "Built an internal quotation generation platform from scratch for the Pre-Sales team, enabling accurate and automated pricing based on cUniSys Techomer requirements."
+      },
+      {
+        "company": "Enterprise Systems India",
+        "title": "Application Developer",
+        "start": "2021-04",
+        "end": "2021-11",
+        "summary": "Provided backend support and maintenance for enterprise applications, resolving production issues and ensuring system stability."
+      },
+      {
+        "company": "FinMetrics Solutions Pvt Ltd",
+        "title": "Software Engineer",
+        "start": "2018-12",
+        "end": "2021-04",
+        "summary": "Developed and maintained RESTful APIs to support core business workflows and integrations."
+      }
+    ],
+    "education": [
+      "B.Tech. in Electronics and Communication Engineering, B.T. K.I.T (Uttarakhand Technical University)"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2023,
+        "role": "Senior Backend Engineer",
+        "stage_reached": "Interview",
+        "outcome": "Rejected",
+        "feedback": "Strong Java and Spring Boot. System design round weak — struggled with scaling trade-offs."
+      },
+      {
+        "year": 2025,
+        "role": "Backend Engineer II",
+        "stage_reached": "Technical Round 2",
+        "outcome": "Rejected",
+        "feedback": "Good Kafka and RabbitMQ depth. AWS knowledge limited to S3/SQS basics; system design still weak."
+      },
+      {
+        "year": 2026,
+        "role": "Senior Backend Engineer",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [
+      {
+        "title": "Order Event Pipeline",
+        "stack": [
+          "Java",
+          "Kafka",
+          "Redis"
+        ],
+        "description": "Exactly-once order event processing with idempotency keys in Redis"
+      }
+    ],
+    "recruiter_notes": [
+      "Third application in four years; consistent interest in senior backend band"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "Java",
+      "assertion": "7+ years of experience designing and delivering scalable backend systems and APIs",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "Spring Boot",
+      "assertion": "Designed and implemented new backend features for a microservices-based platform",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "AWS",
+      "assertion": "AWS Certified Cloud Practitioner",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "RabbitMQ",
+      "assertion": "SpringBoot, Spring Security, Mockito, S3, Kafka, NoSQL, Microservices, Redis",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "Redis",
+      "assertion": "SpringBoot, Spring Security, Mockito, S3, Kafka, NoSQL, Microservices, Redis",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "Kafka",
+      "assertion": "SpringBoot, Spring Security, Mockito, S3, Kafka, NoSQL, Microservices, Redis",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "Spring Security",
+      "assertion": "SpringBoot, Spring Security, Mockito, S3, Kafka, NoSQL, Microservices, Redis",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "Spring Cloud",
+      "assertion": "SpringBoot, Spring Security, Mockito, S3, Kafka, NoSQL, Microservices, Redis",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "SQL",
+      "assertion": "Lists SQL on resume",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "NoSQL",
+      "assertion": "Lists NoSQL on resume",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "Hibernate",
+      "assertion": "Lists Hibernate on resume",
+      "source": "resume"
+    },
+    {
+      "id": "c12",
+      "skill": "Spring",
+      "assertion": "Lists Spring on resume",
+      "source": "resume"
+    }
+  ],
+  "resume_file": "Vaishali_resume.pdf"
+}

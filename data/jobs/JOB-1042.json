@@ -1,0 +1,9 @@
+{
+  "job_id": "JOB-1042",
+  "title": "Senior Backend Engineer (Java)",
+  "department": "Platform Engineering",
+  "location": "Gurugram · Hybrid",
+  "status": "Open",
+  "posted": "2026-09-02",
+  "jd_text": "Senior Backend Engineer (Java)\n\nOwn the architecture of high-throughput event-driven services.\n\nRequirements:\n- 5+ years of Java and Spring Boot in production\n- Deep experience with Kafka or RabbitMQ and event-driven architecture\n- Strong system design skills: partitioning, idempotency, back-pressure, observability\n- AWS experience (S3, SQS, ECS/EKS) and infrastructure-as-code\n- Redis or another caching layer at scale\n- Relational (PostgreSQL/SQL) and NoSQL data modelling\n- Mentoring engineers and leading design reviews\n"
+}

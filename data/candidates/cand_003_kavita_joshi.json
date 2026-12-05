@@ -1,0 +1,151 @@
+{
+  "id": "cand_003_kavita_joshi",
+  "name": "Kavita Joshi",
+  "aliases": [
+    "Kavita J.",
+    "K. Joshi"
+  ],
+  "email": "kavita.joshi@example.com",
+  "current_title": "Business Analyst & Enterprise Architecture Consultant",
+  "location": "India",
+  "handles": {
+    "github": null,
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/kavita-joshi"
+  },
+  "resume": {
+    "raw_text": "CORE COMPETENCIES \n \n \n \n \n \n \n \nSOFT SKILLS \nAnalytical-Thinker \nCollaborator \nCommunicator \nPlanner \nACADEMIA \n NIT Hamirpur – M.Tech in Electronics & \nCommunication Engineering | Jul 2019 – Jun \n2021 \n MBA Fellowship – Cohort Masterclasses \n(BCG, ISB, McKinsey Alumni) \n Bipin Tripathi Kumaon Institute of \nTechnology – B.Tech in Electronics & Commu-\nnication Engineering | Aug 2013 – May 2017 \nCertifications \n AIGPE Certified Value Stream Mapping \nSpecialist \n Google Data Analytics Professional \n IIBA Certified Business Analyst \n Google Project Management Certificate by \nCoursera\n Fundamentals OF AI Product \nManagement by Udemy\nPROFILE SUMMARY \nBusiness Analyst & Enterprise Architecture Consultant with 3+ years of \nexperience in business process optimization, enterprise architecture design, \nand digital transformation. \n Skilled in requirement gathering, stakeholder engagement, market research, and \ncross-functional collaboration, ensuring alignment of technology with business \nobjectives. \n Experienced in conducting architecture maturity assessments, workflow \nredesign, process re-engineering, and enterprise application/platform \nimplementations. \n Strong academic foundation in Electronics & Communication Engineering, \nsupported by certifications in Business Analysis, Data Analytics, and Value Stream \nMapping. \nWORK EXPERIENCE \nCloudOptix | Business Process Consultant | Aug 2024 – Jan 2025 \nOptimized internal processes by identifying and closing operational gaps across \nworkflows. \n Defined and structured services and microservices to strengthen cUniSys Techomer \ndelivery models. \n Engaged with SMEs to extract business-critical insights and validate service \neffectiveness. \n Delivered actionable process improvement recommendations that enhanced \noperational efficiency. \nIgniteWorks | Business Analyst – Enterprise Architecture \nFeb 2022 – Aug 2024 \n Led enterprise architecture maturity assessments to measure digital \nreadiness and capability gaps. \n Designed and rolled out an EA operating model and roadmap , aligning \narchitecture with corporate strategy. \n Enhanced organizational agility by streamlining workflows, driving \nautomation, and eliminating redundancies. \n Conducted technology landscape assessments to rationalize applications and \noptimize platform ecosystems. \n Directed the selection and deployment of enterprise platforms and \napplications tailored to business priorities. \n Created enterprise-wide architecture blueprints across business, application, \ndata, and technology layers. \n Established data, technology, and application frameworks embedding \ngovernance and compliance standards. \n Re-engineered business processes using BPMN modeling, delivering scalability \nand process excellence. \n Implemented EA governance tools (Orbus, LeanIX) to institutionalize \narchitectural practices. \n Recognized for rapid growth with the fastest performance hike in 6 months , \nmoving to client-facing leadership within 1 year. \n Partnered with CXOs and IT leaders to align digital strategy with business \ntransformation goals. \nLEADERSHIP & EXTRACURRICULAR ACTIVITIES \n Co-Chair, Office of Career Services, Global Governance Initiative – Forged \npartnerships with top firms, organized community career events. \n McKinsey Next Gen Women Leader 2022 (APAC) – Participated in leadership, \nproblem-solving, and networking workshops. \n Awarded by client stakeholders and CIO for impactful product demonstration and \nquality deliverables. \n \nCross-Functional Collaboration \nEA Tools Implementation Transfer \nApplication & Platform Assessment \nDigital Transformation \nWorkflow Optimization \nProcess Re-engineering \nStakeholder Engagement \nRequirement Gathering \nEnterprise Architecture \nBusiness Analysis \nKavita Joshi \nBusiness Analyst & Enterprise Architecture \nConsultant | Driving Process Optimization & \nDigital Transformation \n📞 +91-90000-00003 \n📧 kavita.joshi@example.com \n🔗 linkedin.com/in/Kavita-Joshi \n\nLinks: https://www.linkedin.com/in/kavita-joshi?utm_source=chatgpt.com",
+    "years_experience": 3.0,
+    "claimed_skills": [
+      "Business Analysis",
+      "Enterprise Architecture",
+      "Digital Transformation",
+      "Workflow Optimization",
+      "Process Re-engineering",
+      "Stakeholder Engagement",
+      "Requirement Gathering",
+      "Cross-Functional Collaboration",
+      "EA Tools Implementation Transfer",
+      "Application & Platform Assessment",
+      "Google Data Analytics Professional",
+      "IIBA Certified Business Analyst"
+    ],
+    "work_history": [
+      {
+        "company": "CloudOptix",
+        "title": "Business Process Consultant",
+        "start": "2024-08",
+        "end": "2025-01",
+        "summary": "Optimized internal processes, defined services and microservices, engaged with SMEs, delivered process improvement recommendations."
+      },
+      {
+        "company": "IgniteWorks",
+        "title": "Business Analyst – Enterprise Architecture",
+        "start": "2022-02",
+        "end": "2024-08",
+        "summary": "Led enterprise architecture maturity assessments, designed EA operating model, enhanced organizational agility, conducted technology landscape assessments, directed platform selection and deployment, created enterprise-wide architecture blu…"
+      }
+    ],
+    "education": [
+      "NIT Hamirpur – M.Tech in Electronics & Communication Engineering | Jul 2019 – Jun 2021",
+      "Bipin Tripathi Kumaon Institute of Technology – B.Tech in Electronics & Communication Engineering | Aug 2013 – May 2017"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2025,
+        "role": "Business Analyst",
+        "stage_reached": "Final Round",
+        "outcome": "Offer Declined",
+        "feedback": "Excellent stakeholder communication and requirement gathering. Strong enterprise architecture tooling knowledge. Declined for a consulting role."
+      },
+      {
+        "year": 2026,
+        "role": "Backend Engineer II",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [],
+    "recruiter_notes": [
+      "Applied to an engineering role; background is business analysis / EA — confirm intent"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "Business Analysis",
+      "assertion": "3+ years of experience in business process optimization, enterprise architecture design, and digital transformation",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "Enterprise Architecture",
+      "assertion": "Led enterprise architecture maturity assessments to measure digital readiness and capability gaps. Designed and rolled out an EA operating model and roadmap",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "Digital Transformation",
+      "assertion": "Partnered with CXOs and IT leaders to align digital strategy with business transformation goals. Experienced in conducting architecture maturity assessments, workflow redesign, process re-engineering, and enterprise application/platform implementations",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "Workflow Optimization",
+      "assertion": "Optimized internal processes by identifying and closing operational gaps across workflows. Enhanced organizational agility by streamlining workflows, driving automation, and eliminating redundancies",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "Process Re-engineering",
+      "assertion": "Re-engineered business processes using BPMN modeling, delivering scalability and process excellence",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "Stakeholder Engagement",
+      "assertion": "Engaged with SMEs to extract business-critical insights and validate service effectiveness",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "Requirement Gathering",
+      "assertion": "Skilled in requirement gathering, stakeholder engagement, market research, and cross-functional collaboration, ensuring alignment of technology with business objectives",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "Cross-Functional Collaboration",
+      "assertion": "Skilled in requirement gathering, stakeholder engagement, market research, and cross-functional collaboration, ensuring alignment of technology with business objectives",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "EA Tools Implementation Transfer",
+      "assertion": "Implemented EA governance tools (Orbus, LeanIX) to institutionalize architectural practices",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "Application & Platform Assessment",
+      "assertion": "Conducted technology landscape assessments to rationalize applications and optimize platform ecosystems. Directed the selection and deployment of enterprise platforms and applications tailored to business priorities",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "Google Data Analytics Professional",
+      "assertion": "Strong academic foundation in Electronics & Communication Engineering, supported by certifications in Business Analysis, Data Analytics, and Value Stream Mapping",
+      "source": "resume"
+    },
+    {
+      "id": "c12",
+      "skill": "IIBA Certified Business Analyst",
+      "assertion": "Strong academic foundation in Electronics & Communication Engineering, supported by certifications in Business Analysis, Data Analytics, and Value Stream Mapping",
+      "source": "resume"
+    }
+  ],
+  "resume_file": "Kavita Joshi.pdf"
+}

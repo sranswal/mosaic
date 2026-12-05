@@ -1,0 +1,9 @@
+{
+  "job_id": "JOB-1037",
+  "title": "Backend Engineer II (Python / Go)",
+  "department": "Data Platform",
+  "location": "Bengaluru · Remote",
+  "status": "Open",
+  "posted": "2026-08-12",
+  "jd_text": "Backend Engineer II\n\nWe are hiring a Backend Engineer II to own high-throughput services.\n\nRequirements:\n- 4+ years of backend development in Python or Go\n- Strong understanding of distributed systems and system design at scale\n- Hands-on experience with AWS (EC2, Lambda, S3) and infrastructure as code\n- Proficiency with PostgreSQL, including query optimisation\n- Experience with Docker and Kubernetes in production\n- Familiarity with message queues (Kafka, Redis Streams)\n- CI/CD ownership (GitHub Actions or similar)\n"
+}

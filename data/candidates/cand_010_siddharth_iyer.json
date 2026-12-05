@@ -1,0 +1,128 @@
+{
+  "id": "cand_010_siddharth_iyer",
+  "name": "Siddharth Iyer",
+  "resume_file": "230C2030185_Aditya Yadav.pdf",
+  "aliases": [
+    "Siddharth I.",
+    "S. Iyer"
+  ],
+  "email": "siddharth.iyer@example.com",
+  "current_title": "BTech CSE Student",
+  "location": "Haryana, India",
+  "handles": {
+    "github": "siddharthiyer-ai",
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/siddharth-iyer"
+  },
+  "resume": {
+    "raw_text": "Siddharth Iyer\nBtech CSE|AI/ML|2027\n+91-90000-00010|siddharth.iyer@example.com|LinkedIn|GitHub\nPortfolio|Engineering Playbook|Change Blueprint\nEducation\nBTECH, CSE 2023 – 2027\nCGPA: 5.6 / 10\n12th|RC Green Field School CBSE / HARYANA\nScience 75%\n10th|Yaduvanshi Shiksha Niketan School CBSE / HARYANA\n79%\nSkills\nLanguages:Python, C++, JavaScriptF rameworks:TensorFlow, PyTorch, OpenCV, NumPy\nML/AI:Deep Learning, LSTM, CNNs, NLP, Computer VisionT ools:Git, Jupyter, VS Code\nProjects\nAI-Based Stock Market Price Prediction using ML, LSTM & LLMJun – Jul 2025\nTech: Python, HTML, JSON, LSTM, LLM\n•Built a hybrid prediction system combining LSTM time-series modeling with LLM-driven financial sentiment\nanalysis.\n•Integrated market sentiment with price trends; evaluated with R 2 score and visualized via dashboards.\nRFI Streak Detection in SAR Imagery2025\nTech: Python, YOLOv11, PyTorch, NWD Loss\n•Augmented YOLOv11 with a P2 stride-4 detection head and Normalized Wasserstein Distance loss to detect\ntiny RFI streaks in SAR images.\n•Achieved mAP@50 of 0.785 via a five-fold prediction ensemble, a +10.1% improvement over the best single-fold\nmodel.\nContext-Aware VS Code Extension2025\nTech: TypeScript, VS Code API, Node.js\n•Built a VS Code extension that understands full project context rather than pattern matching, acting as an\nintelligent private tutor.\n•Provides context-aware suggestions, explanations, and guidance tailored to the user’s current codebase and\nlearning needs.\nResearch / Thesis\nAI-Based Stock Market Price Prediction using Deep Learning & LLMJun – Jul 2025\n•Designed a hybrid forecasting system merging LSTM time-series models with LLM sentiment extraction from\nfinancial news.\n•Preprocessed historical stock data and trained deep learning models evaluated using R 2 score.\n•Integrated qualitative sentiment with quantitative price trends; visualized predictions via analytical dash-\nboards.\nAchievements & Responsibilities\n•Solved100+ DSA problemsacross competitive platforms (LeetCode, HackerRank, etc.).\n•Built and contributed to3 ML/AI projectsusing real-world datasets in computer vision and finance.\n•Authored detailed engineering documentation (Portfolio, Playbook, Change Blueprint) for all major projects.\n\nLinks: https://docs.google.com/document/d/1H9zNEqOyFCBR0BJB3MS2MmJvelose4A7/edit?usp=drive_link&ouid=10040+91-90+91-90000-000105917&rtpof=true&sd=true https://docs.google.com/document/d/1JmyHtGG6qqnXlfQ8CHFC0HGfs6gBDdA6/edit?usp=drive_link&ouid=10040+91-90+91-90000-000105917&rtpof=true&sd=true https://docs.google.com/document/d/1OFlXDjZ6O8f94xm_t3N5SrwnRAE2FebY/edit?usp=drive_link&ouid=10040+91-90+91-90000-000105917&rtpof=true&sd=true https://github.com/Siddharth-Iyer-ai https://www.linkedin.com/in/siddharth-iyer",
+    "years_experience": 0.0,
+    "claimed_skills": [
+      "Python",
+      "C++",
+      "JavaScript",
+      "TensorFlow",
+      "PyTorch",
+      "OpenCV",
+      "NumPy",
+      "Deep Learning",
+      "Computer Vision",
+      "YOLOv11",
+      "TypeScript",
+      "Node.js"
+    ],
+    "work_history": [],
+    "education": [
+      "BTech CSE, Apex University (2023 - 2027)"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2026,
+        "role": "AI/ML Intern",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [],
+    "recruiter_notes": [
+      "AI/ML specialisation; NAME COLLISION with cand_009 — verify by email"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "Python",
+      "assertion": "Used Python in building an AI-Based Stock Market Price Prediction system and an RFI Streak Detection project in SAR imagery.",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "C++",
+      "assertion": "Claimed C++ as a language skill in the resume skills section.",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "JavaScript",
+      "assertion": "Claimed JavaScript as a language skill in the resume skills section.",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "TensorFlow",
+      "assertion": "Claimed TensorFlow as a framework skill in the resume skills section.",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "PyTorch",
+      "assertion": "Used PyTorch in the RFI Streak Detection in SAR Imagery project.",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "OpenCV",
+      "assertion": "Claimed OpenCV as a framework skill in the resume skills section.",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "NumPy",
+      "assertion": "Claimed NumPy as a framework skill in the resume skills section.",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "Deep Learning",
+      "assertion": "Applied Deep Learning in the research thesis for AI-Based Stock Market Price Prediction using Deep Learning & LLM.",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "Computer Vision",
+      "assertion": "Built and contributed to ML/AI projects using real-world datasets in computer vision, including RFI Streak Detection in SAR Imagery.",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "YOLOv11",
+      "assertion": "Augmented YOLOv11 with a P2 stride-4 detection head to detect tiny RFI streaks in SAR images.",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "TypeScript",
+      "assertion": "Used TypeScript to build a Context-Aware VS Code Extension.",
+      "source": "resume"
+    },
+    {
+      "id": "c12",
+      "skill": "Node.js",
+      "assertion": "Used Node.js in the tech stack for building the Context-Aware VS Code Extension.",
+      "source": "resume"
+    }
+  ]
+}

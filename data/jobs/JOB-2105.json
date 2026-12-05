@@ -1,0 +1,9 @@
+{
+  "job_id": "JOB-2105",
+  "title": "Cyber Security Intern",
+  "department": "Security",
+  "location": "Gurugram · On-site",
+  "status": "Open",
+  "posted": "2026-09-12",
+  "jd_text": "Cyber Security Intern (6 months)\n\nSupport vulnerability assessment and security automation for our platform.\n\nRequirements:\n- Networking fundamentals: TCP/IP, ports, protocols\n- Reconnaissance and scanning tools: Nmap, Metasploit, Burp Suite or similar\n- Python and Bash scripting for automation\n- Linux administration basics; access control and encryption fundamentals (PKI, RBAC)\n- Web application security concepts (OWASP Top 10)\n- Documenting findings clearly; CTF or lab experience is a plus"
+}

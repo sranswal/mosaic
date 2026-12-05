@@ -1,0 +1,9 @@
+{
+  "job_id": "JOB-2102",
+  "title": "AI/ML Intern — Applied ML",
+  "department": "Applied AI",
+  "location": "Gurugram · Hybrid",
+  "status": "Open",
+  "posted": "2026-09-15",
+  "jd_text": "AI/ML Intern — Applied ML (6 months, batch of 2027)\n\nTrain, evaluate and ship models for candidate–job matching and document understanding.\n\nRequirements:\n- Python with NumPy, Pandas and scikit-learn\n- Deep learning with PyTorch or TensorFlow; CNNs, transfer learning, LSTMs or transformers\n- Computer vision or NLP project experience (OpenCV, HuggingFace Transformers)\n- Model evaluation: train/validation splits, metrics, avoiding leakage\n- Serving a model behind an API (Flask or FastAPI) — deployment experience is a strong plus\n- SQL for pulling training data\n- Jupyter-based experimentation with reproducible notebooks on GitHub"
+}

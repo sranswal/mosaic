@@ -1,0 +1,64 @@
+{
+  "available": true,
+  "fetched_at": "2026-09-19T09:33:30.026218+00:00",
+  "username": "aaradhya1205",
+  "profile_url": "https://github.com/aaradhya1205",
+  "name": null,
+  "bio": null,
+  "company": null,
+  "location": null,
+  "followers": 0,
+  "public_repos": 2,
+  "created_at": "2024-11-26T06:51:25Z",
+  "repos": 2,
+  "forks": 0,
+  "languages": {
+    "HTML": 0.949,
+    "Jupyter Notebook": 0.025,
+    "TypeScript": 0.014,
+    "Python": 0.011,
+    "CSS": 0.0,
+    "JavaScript": 0.0
+  },
+  "last_commit": "2026-08-22T13:21:56Z",
+  "notable_repos": [
+    {
+      "name": "recon-copilot",
+      "url": "https://github.com/aaradhya1205/recon-copilot",
+      "language": "HTML",
+      "stars": 0,
+      "description": "AI-assisted multi-source settlement reconciliation for Razorpay merchants \u2014 Razorpay AI Builder Internship 2026, Track 4",
+      "pushed_at": "2026-08-22T13:21:56Z",
+      "topics": []
+    },
+    {
+      "name": "Sarcasm-Detection",
+      "url": "https://github.com/aaradhya1205/Sarcasm-Detection",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-09-28T05:20:46Z",
+      "topics": []
+    }
+  ],
+  "all_repos": [
+    {
+      "name": "recon-copilot",
+      "url": "https://github.com/aaradhya1205/recon-copilot",
+      "language": "HTML",
+      "stars": 0,
+      "description": "AI-assisted multi-source settlement reconciliation for Razorpay merchants \u2014 Razorpay AI Builder Internship 2026, Track 4",
+      "pushed_at": "2026-08-22T13:21:56Z",
+      "topics": []
+    },
+    {
+      "name": "Sarcasm-Detection",
+      "url": "https://github.com/aaradhya1205/Sarcasm-Detection",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-09-28T05:20:46Z",
+      "topics": []
+    }
+  ]
+}

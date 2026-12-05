@@ -1,0 +1,11 @@
+# Runtime (what Render installs). Cognee is dev/seed-time only — see requirements-cognee.txt.
+fastapi
+uvicorn[standard]
+httpx
+pydantic
+python-dotenv
+python-multipart
+tavily-python
+pypdf
+python-docx
+neo4j

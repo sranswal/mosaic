@@ -1,0 +1,9 @@
+{
+  "job_id": "JOB-1041",
+  "title": "Backend Engineer II (Java)",
+  "department": "Platform Engineering",
+  "location": "Gurugram · Hybrid",
+  "status": "Open",
+  "posted": "2026-08-28",
+  "jd_text": "Backend Engineer II (Java)\n\nWe are hiring a Backend Engineer II to build and own services on our order and fulfilment platform.\n\nRequirements:\n- 2+ years building backend services in Java with Spring Boot\n- Solid understanding of system design: scalability, caching, failure modes\n- Experience with PostgreSQL or another relational database, including schema design\n- Hands-on with Docker; Kubernetes exposure is a plus\n- Familiarity with message queues (Kafka or RabbitMQ)\n- Experience securing APIs (Spring Security, JWT/OAuth)\n- CI/CD ownership (Jenkins or GitHub Actions)\n- Comfortable with Python for scripting and data tooling\n"
+}

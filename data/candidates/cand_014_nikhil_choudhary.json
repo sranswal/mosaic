@@ -1,0 +1,144 @@
+{
+  "id": "cand_014_nikhil_choudhary",
+  "name": "Nikhil Choudhary",
+  "resume_file": "230C2030289_Aadit Bassi.pdf",
+  "aliases": [
+    "Nikhil C.",
+    "N. Choudhary"
+  ],
+  "email": "nikhil.choudhary@example.com",
+  "current_title": "AI/ML Intern & Team Leader",
+  "location": "India",
+  "handles": {
+    "github": "nikhilc-dev",
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/nikhil-choudhary"
+  },
+  "resume": {
+    "raw_text": "Nikhil Choudhary\nB.Tech Computer Science & Engineering — 2023 – 2027\n+91-90000-00014 — nikhil.choudhary@example.com\nLinkedIn — GitHub\nPortfolio — Engineering Playbook — Change Blueprint\nEducation\nApex University2023 – 2027\nB.Tech in Computer Science and Engineering\nCGPA: 6.51 / 10.0\nNavyug Convent Sr. Sec School12th CBSE\nScore: 88%\nMount Olympus School10th CBSE\nScore: 90.2%\nSkills\nProgramming:C++, Python, Java, SQL, JavaScript\nAI / ML:Machine Learning, Deep Learning, CNNs, Transfer Learning, Computer Vision\nFrameworks & Libraries:TensorFlow, Keras, PyTorch, OpenCV, NumPy\nTools:Git, Jupyter Notebook, Google Colab, VS Code, Figma\nOperating Systems:Windows, macOS\nExperience\nSkillForge — AI/ML Intern & Team LeaderJune 2025 – Sept 2025\n•Led a technical team in developing and experimenting with AI/ML models for deployment-oriented\nworkflows.\n•Designed and integrated an AI-based assessment system including chatbot interface, automated eval-\nuation pipeline, and proctoring camera integration.\n•Coordinated model reviews, experimentation cycles, and peer mentoring to ensure system reliability.\nProjects\nMultimodal Glaucoma DetectionAug 2025 - Dec 2025 — Demo — Playbook\nTech: PyTorch, OpenCV, NumPy, Transfer Learning\n•Developed a multimodal AI system integrating retinal fundus imaging with visual field analysis for\nglaucoma classification.\n•Implemented ROI-based optic disc localisation using green-channel extraction, CLAHE, and Hough\nTransform.\n•Fine-tuned ResNet-50 via transfer learning achieving 90–92% classification accuracy.\n•Incorporated MRF-style (Melbourne Rapid Fields) inspired structure–function correlation.\nAI Assessment TestJun 2025 - Sept 2025 — Demo — Playbook\nTech: React, Node.js, Express.js, MongoDB, Flask, NLP, OpenCV\n•Led the development of an AI-powered assessment platform integrating automated evaluation and\ncandidate monitoring.\n•Designed a chatbot-based interface for interactive test conduction and response collection.\n•Implemented an automated evaluation pipeline for objective and subjective answer analysis.\n•Integrated proctoring module using computer vision techniques for real-time monitoring.\nFood Costa - Full Stack Web ApplicationAug 2024 - Dec 2024 — Demo — Playbook\nTech: HTML, CSS, JavaScript, Node.js, MongoDB\n•Architected and developed a full-stack food-ordering platform with secure user authentication and\nreal-time order tracking.\n•Designed RESTful APIs using Node.js and integrated MongoDB for efficient data storage and re-\ntrieval.\n•Structured database schema for user, product, and transaction management ensuring data consis-\ntency.\nCertifications\n•Caltech AI & Machine Learning Program — Simplilearn (Sept 2024)\n•Deep Learning with TensorFlow — Simplilearn (May 2025)\n•C++ Programming Certification — Udemy (May 2025)\n•AI/ML Internship & Team Leadership Certificate — SkillForge (2025)\nAchievements & Responsibilities\n•Team Leader during AI/ML Internship at SkillForge.\n•Research-oriented project in Medical AI (Ophthalmology domain).\n•Active volunteer with ACM Club.\n\nLinks: https://bmlmunjaluniversity-my.sharepoint.com/:w:/g/personal/aadit_bassi_23cse_bmu_edu_in/IQB_vl6uN1YZQp8-XtZ0rW5CAWW4-OK0silMoarL3Mldd-w?e=KJMHEb https://bmlmunjaluniversity-my.sharepoint.com/:w:/g/personal/aadit_bassi_23cse_bmu_edu_in/IQBqmdYrYOMzTrzo34rvt2RrAaOYDfcFaBpGs1ezUBtkfOY?e=jOs5e0 https://bmlmunjaluniversity-my.sharepoint.com/:w:/g/personal/aadit_bassi_23cse_bmu_edu_in/IQCg9p7LE4PCRpycKK-qcouaAVA20rBS-Sb2VH-wsXjoC_M?e=oh4AVJ https://bmlmunjaluniversity-my.sharepoint.com/:w:/g/personal/aadit_bassi_23cse_bmu_edu_in/IQCj6RXuQw2mTIlMqynwGUTsAaSm4insuaRIRwN19IdDBQ8?e=e4tBAy https://bmlmunjaluniversity-my.sharepoint.com/:w:/g/personal/aadit_bassi_23cse_bmu_edu_in/IQCxUZBjXJJ4Qab753iUjzHUATVddmE8wMRG7nyb-1E6YtE?e=JlhRU3 https://bmlmunjaluniversity-my.sharepoint.com/:w:/g/personal/aadit_bassi_23cse_bmu_edu_in/IQD8bxGuQrWTT5hcnyncM9zXAWmIj0Ej-MmrvQAwRmeTw7Q?e=51OcJ0 https://github.com/nikhilc-dev/AI-Assessment-Test https://github.com/Aadit33-cyber https://github.com/Aadit33-cyber/Food-Costa https://github.com/Aadit33-cyber/Multimodal-Glaucoma-Detection-Using-Retinal-Fundus-Imaging-and-Visual-Field-Analysis https://www.linkedin.com/in/nikhil-choudhary",
+    "years_experience": 0.0,
+    "claimed_skills": [
+      "Python",
+      "C++",
+      "Java",
+      "SQL",
+      "JavaScript",
+      "PyTorch",
+      "TensorFlow",
+      "OpenCV",
+      "React",
+      "Node.js",
+      "MongoDB"
+    ],
+    "work_history": [
+      {
+        "company": "SkillForge",
+        "title": "AI/ML Intern & Team Leader",
+        "start": "2025-06",
+        "end": "2025-09",
+        "summary": "Led a technical team in developing AI/ML models, designed an AI-based assessment system with chatbot and proctoring, and coordinated peer mentoring."
+      }
+    ],
+    "education": [
+      "B.Tech in Computer Science and Engineering, Apex University (2023 – 2027)"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2025,
+        "role": "ML Intern",
+        "stage_reached": "Interview",
+        "outcome": "Rejected",
+        "feedback": "Solid CNN and transfer-learning understanding. Weak on deployment; no experience serving models."
+      },
+      {
+        "year": 2026,
+        "role": "AI/ML Intern",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [
+      {
+        "title": "Plant Disease Classifier",
+        "stack": [
+          "Python",
+          "PyTorch",
+          "OpenCV"
+        ],
+        "description": "Transfer-learning CNN with a small Flask demo"
+      }
+    ],
+    "recruiter_notes": []
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "C++",
+      "assertion": "Completed a C++ Programming Certification from Udemy in May 2025",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "Python",
+      "assertion": "Listed under Programming skills in resume",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "Java",
+      "assertion": "Listed under Programming skills in resume",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "SQL",
+      "assertion": "Listed under Programming skills in resume",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "JavaScript",
+      "assertion": "Used JavaScript in the Food Costa full-stack web application project",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "PyTorch",
+      "assertion": "Used PyTorch in the Multimodal Glaucoma Detection project",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "TensorFlow",
+      "assertion": "Completed Deep Learning with TensorFlow certification from Simplilearn in May 2025",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "OpenCV",
+      "assertion": "Used OpenCV for ROI-based optic disc localisation in the Multimodal Glaucoma Detection project",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "React",
+      "assertion": "Used React in the AI Assessment Test platform project",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "Node.js",
+      "assertion": "Used Node.js to design RESTful APIs in the Food Costa web application project",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "MongoDB",
+      "assertion": "Integrated MongoDB for data storage and retrieval in the Food Costa web application project",
+      "source": "resume"
+    }
+  ]
+}

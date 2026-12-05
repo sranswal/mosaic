@@ -1,0 +1,435 @@
+{
+  "available": true,
+  "fetched_at": "2026-09-19T07:22:07.103707+00:00",
+  "username": "Pdevshali",
+  "profile_url": "https://github.com/Pdevshali",
+  "name": "Prashant Devshali",
+  "bio": "Android Development | Kotlin| java development | Spring Boot | Hibernate| backend ",
+  "company": null,
+  "location": "Uttarakhand, India",
+  "followers": 13,
+  "public_repos": 41,
+  "created_at": "2021-07-22T11:08:54Z",
+  "repos": 37,
+  "forks": 4,
+  "languages": {
+    "Jupyter Notebook": 0.531,
+    "Java": 0.33,
+    "TypeScript": 0.051,
+    "Python": 0.04,
+    "HTML": 0.026,
+    "CSS": 0.021,
+    "PowerShell": 0.001,
+    "SCSS": 0.001
+  },
+  "last_commit": "2026-09-11T11:01:06Z",
+  "notable_repos": [
+    {
+      "name": "Email-Sender",
+      "url": "https://github.com/Pdevshali/Email-Sender",
+      "language": "TypeScript",
+      "stars": 1,
+      "description": "It is simple Email sender web app . It is created using Angular js",
+      "pushed_at": "2024-05-25T13:41:27Z",
+      "topics": []
+    },
+    {
+      "name": "Profile-Setting",
+      "url": "https://github.com/Pdevshali/Profile-Setting",
+      "language": "Kotlin",
+      "stars": 1,
+      "description": "",
+      "pushed_at": "2023-08-23T11:13:37Z",
+      "topics": []
+    },
+    {
+      "name": "Note-Taking-App-Using-Room",
+      "url": "https://github.com/Pdevshali/Note-Taking-App-Using-Room",
+      "language": "Kotlin",
+      "stars": 1,
+      "description": "It is simple Note taking Application Which use Room Database and Perform CRUD operation",
+      "pushed_at": "2023-06-28T04:12:56Z",
+      "topics": []
+    },
+    {
+      "name": "RecyclerViewProject",
+      "url": "https://github.com/Pdevshali/RecyclerViewProject",
+      "language": "Kotlin",
+      "stars": 1,
+      "description": "It is a recycler view project which is simply having the list of items",
+      "pushed_at": "2023-05-02T14:54:17Z",
+      "topics": []
+    },
+    {
+      "name": "citizen-service-portal",
+      "url": "https://github.com/Pdevshali/citizen-service-portal",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-09-11T11:01:06Z",
+      "topics": []
+    },
+    {
+      "name": "Assign-Sol",
+      "url": "https://github.com/Pdevshali/Assign-Sol",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-07-22T16:50:16Z",
+      "topics": []
+    },
+    {
+      "name": "pdevshali",
+      "url": "https://github.com/Pdevshali/pdevshali",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-06-30T05:17:27Z",
+      "topics": []
+    },
+    {
+      "name": "microservice-fitness-apis",
+      "url": "https://github.com/Pdevshali/microservice-fitness-apis",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-22T07:35:09Z",
+      "topics": []
+    }
+  ],
+  "all_repos": [
+    {
+      "name": "citizen-service-portal",
+      "url": "https://github.com/Pdevshali/citizen-service-portal",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-09-11T11:01:06Z",
+      "topics": []
+    },
+    {
+      "name": "Assign-Sol",
+      "url": "https://github.com/Pdevshali/Assign-Sol",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-07-22T16:50:16Z",
+      "topics": []
+    },
+    {
+      "name": "pdevshali",
+      "url": "https://github.com/Pdevshali/pdevshali",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-06-30T05:17:27Z",
+      "topics": []
+    },
+    {
+      "name": "microservice-fitness-apis",
+      "url": "https://github.com/Pdevshali/microservice-fitness-apis",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-22T07:35:09Z",
+      "topics": []
+    },
+    {
+      "name": "fitness-mono",
+      "url": "https://github.com/Pdevshali/fitness-mono",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-01T16:46:06Z",
+      "topics": []
+    },
+    {
+      "name": "Hacathon-project",
+      "url": "https://github.com/Pdevshali/Hacathon-project",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-01T16:31:05Z",
+      "topics": []
+    },
+    {
+      "name": "Decision-System",
+      "url": "https://github.com/Pdevshali/Decision-System",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-01T12:52:13Z",
+      "topics": []
+    },
+    {
+      "name": "depression-detection-using-speech",
+      "url": "https://github.com/Pdevshali/depression-detection-using-speech",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-02-21T17:20:01Z",
+      "topics": []
+    },
+    {
+      "name": "fantasy-premier-league-server",
+      "url": "https://github.com/Pdevshali/fantasy-premier-league-server",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-02-06T16:50:20Z",
+      "topics": []
+    },
+    {
+      "name": "Basic-Duplicate-question-pair",
+      "url": "https://github.com/Pdevshali/Basic-Duplicate-question-pair",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-07-01T17:32:54Z",
+      "topics": []
+    },
+    {
+      "name": "Duplicate-Quetion-Pair",
+      "url": "https://github.com/Pdevshali/Duplicate-Quetion-Pair",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-07-01T09:39:25Z",
+      "topics": []
+    },
+    {
+      "name": "Voting-Angular-Web-App",
+      "url": "https://github.com/Pdevshali/Voting-Angular-Web-App",
+      "language": "TypeScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-04-16T08:49:27Z",
+      "topics": []
+    },
+    {
+      "name": "Polling-Web-App",
+      "url": "https://github.com/Pdevshali/Polling-Web-App",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-02-07T04:23:56Z",
+      "topics": []
+    },
+    {
+      "name": "AI-FItness-Trianer",
+      "url": "https://github.com/Pdevshali/AI-FItness-Trianer",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2024-10-16T01:57:28Z",
+      "topics": []
+    },
+    {
+      "name": "Backend-Income",
+      "url": "https://github.com/Pdevshali/Backend-Income",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2024-10-04T01:08:45Z",
+      "topics": []
+    },
+    {
+      "name": "Income-Expense-Tracker",
+      "url": "https://github.com/Pdevshali/Income-Expense-Tracker",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2024-10-03T13:11:08Z",
+      "topics": []
+    },
+    {
+      "name": "BlogCrudApi",
+      "url": "https://github.com/Pdevshali/BlogCrudApi",
+      "language": "Java",
+      "stars": 0,
+      "description": "It is a Blog Api. Which is performing CRUD Operations.",
+      "pushed_at": "2024-09-15T07:38:38Z",
+      "topics": []
+    },
+    {
+      "name": "SendEmailApi",
+      "url": "https://github.com/Pdevshali/SendEmailApi",
+      "language": "Java",
+      "stars": 0,
+      "description": "in this we created the email sending api using spring boot",
+      "pushed_at": "2024-05-26T07:33:39Z",
+      "topics": []
+    },
+    {
+      "name": "Email-Sender",
+      "url": "https://github.com/Pdevshali/Email-Sender",
+      "language": "TypeScript",
+      "stars": 1,
+      "description": "It is simple Email sender web app . It is created using Angular js",
+      "pushed_at": "2024-05-25T13:41:27Z",
+      "topics": []
+    },
+    {
+      "name": "SpringBootToDoWebApp",
+      "url": "https://github.com/Pdevshali/SpringBootToDoWebApp",
+      "language": "Java",
+      "stars": 0,
+      "description": "Spring Boot ToDo web Application login and registration ",
+      "pushed_at": "2024-04-19T13:32:58Z",
+      "topics": []
+    },
+    {
+      "name": "Profile-Setting",
+      "url": "https://github.com/Pdevshali/Profile-Setting",
+      "language": "Kotlin",
+      "stars": 1,
+      "description": "",
+      "pushed_at": "2023-08-23T11:13:37Z",
+      "topics": []
+    },
+    {
+      "name": "Jetpack-Compose-project",
+      "url": "https://github.com/Pdevshali/Jetpack-Compose-project",
+      "language": "Kotlin",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2023-07-18T03:05:01Z",
+      "topics": []
+    },
+    {
+      "name": "Note-Taking-App-Using-Room",
+      "url": "https://github.com/Pdevshali/Note-Taking-App-Using-Room",
+      "language": "Kotlin",
+      "stars": 1,
+      "description": "It is simple Note taking Application Which use Room Database and Perform CRUD operation",
+      "pushed_at": "2023-06-28T04:12:56Z",
+      "topics": []
+    },
+    {
+      "name": "Video-Calling-Application",
+      "url": "https://github.com/Pdevshali/Video-Calling-Application",
+      "language": "Kotlin",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2023-05-22T05:35:51Z",
+      "topics": []
+    },
+    {
+      "name": "Random-Jokes-Generator-app",
+      "url": "https://github.com/Pdevshali/Random-Jokes-Generator-app",
+      "language": "Kotlin",
+      "stars": 0,
+      "description": "It is random joke generator android apllication",
+      "pushed_at": "2023-05-06T17:54:59Z",
+      "topics": []
+    },
+    {
+      "name": "Random-Joke-Generator",
+      "url": "https://github.com/Pdevshali/Random-Joke-Generator",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2023-05-06T17:52:01Z",
+      "topics": []
+    },
+    {
+      "name": "file-Uploading-NodeJs",
+      "url": "https://github.com/Pdevshali/file-Uploading-NodeJs",
+      "language": "JavaScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2023-05-04T13:09:04Z",
+      "topics": []
+    },
+    {
+      "name": "Api-and-RecycleView-Based-project",
+      "url": "https://github.com/Pdevshali/Api-and-RecycleView-Based-project",
+      "language": "Kotlin",
+      "stars": 0,
+      "description": "simply fetch the product information",
+      "pushed_at": "2023-05-04T06:27:42Z",
+      "topics": []
+    },
+    {
+      "name": "RecyclerViewProject",
+      "url": "https://github.com/Pdevshali/RecyclerViewProject",
+      "language": "Kotlin",
+      "stars": 1,
+      "description": "It is a recycler view project which is simply having the list of items",
+      "pushed_at": "2023-05-02T14:54:17Z",
+      "topics": []
+    },
+    {
+      "name": "Fragment-Based-Project",
+      "url": "https://github.com/Pdevshali/Fragment-Based-Project",
+      "language": "Kotlin",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2023-04-26T02:07:38Z",
+      "topics": []
+    },
+    {
+      "name": "AgeInMinutesApp",
+      "url": "https://github.com/Pdevshali/AgeInMinutesApp",
+      "language": "Kotlin",
+      "stars": 0,
+      "description": "It is a simple app for calculating your age in minutes",
+      "pushed_at": "2023-04-10T13:53:15Z",
+      "topics": []
+    },
+    {
+      "name": "Landing_page",
+      "url": "https://github.com/Pdevshali/Landing_page",
+      "language": "CSS",
+      "stars": 0,
+      "description": "Advance CSS is used",
+      "pushed_at": "2023-03-27T17:21:39Z",
+      "topics": []
+    },
+    {
+      "name": "AlertDialogueBox",
+      "url": "https://github.com/Pdevshali/AlertDialogueBox",
+      "language": "Kotlin",
+      "stars": 0,
+      "description": "It is a simple alert dialogue Box project. It is using alert dialogue box concept to build a project",
+      "pushed_at": "2023-03-24T13:21:40Z",
+      "topics": []
+    },
+    {
+      "name": "ToDoList",
+      "url": "https://github.com/Pdevshali/ToDoList",
+      "language": "CSS",
+      "stars": 0,
+      "description": "It is simple to do list by using express.js",
+      "pushed_at": "2022-08-19T16:35:41Z",
+      "topics": []
+    },
+    {
+      "name": "tempareture-converter",
+      "url": "https://github.com/Pdevshali/tempareture-converter",
+      "language": "JavaScript",
+      "stars": 0,
+      "description": "convert Celsius to Fahrenheit and vice versa",
+      "pushed_at": "2021-10-29T10:17:13Z",
+      "topics": []
+    },
+    {
+      "name": "randomJokes",
+      "url": "https://github.com/Pdevshali/randomJokes",
+      "language": "HTML",
+      "stars": 0,
+      "description": "click to get dad jokes",
+      "pushed_at": "2021-09-29T05:08:30Z",
+      "topics": []
+    },
+    {
+      "name": "file-uploading",
+      "url": "https://github.com/Pdevshali/file-uploading",
+      "language": "PHP",
+      "stars": 0,
+      "description": "uploading file ",
+      "pushed_at": "2021-09-22T13:57:25Z",
+      "topics": []
+    }
+  ]
+}

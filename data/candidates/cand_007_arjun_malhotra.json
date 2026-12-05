@@ -1,0 +1,138 @@
+{
+  "id": "cand_007_arjun_malhotra",
+  "name": "Arjun Malhotra",
+  "resume_file": "230C2030083_Arjun Malhotra.pdf",
+  "aliases": [
+    "Arjun M.",
+    "A. Malhotra"
+  ],
+  "email": null,
+  "current_title": "Research Intern",
+  "location": "Gurugram, Haryana",
+  "handles": {
+    "github": "arjunmalhotra-dev",
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/arjun-malhotra"
+  },
+  "resume": {
+    "raw_text": "Arjun Malhotra\nB.Tech-CSE — CORE-CSE — 2027\n+91-90000-00007 — mail — LinkedIn — GitHub\nPortfolio: Portfolio — Engineering Playbook — Blueprint\nEducation\nApex University, Gurugram, Haryana 2023 – Present\nB.Tech in Computer Science and Engineering CGPA: 7.0 / 10.0\nMount Litera Zee School, Jhansi, Uttar Pradesh 2023\nSenior Secondary – CBSE (Science) Percentage: 70%\nRani Laxmibai Public School, Jhansi, Uttar Pradesh 2021\nSecondary – ICSE Percentage: 89%\nSkills\nProgramming Languages:Python, C++, Java, SQL\nML & AI:Speech Processing, NLP, Deep Learning, Classifiers, Model Evaluation, TF-IDF\nF rameworks & Libraries:PyTorch, Hugging Face, scikit-learn, React, Node.js, FastAPI, Streamlit\nData & Research:Dataset Annotation, Data Cleaning, FAISS, SQLite FTS5, SentenceTransformers\nDatabases & T ools:MongoDB, MySQL, Git, Docker, AWS, Linux\nConcepts:Object-Oriented Programming, Data Structures & Algorithms\nProjects\nResearch Gap Analyzer2026|Playbook\nTech Stack: Python, FastAPI, F AISS, SQLite FTS5, SentenceTransformers, scikit-learn\n•Built a data pipeline to parse and clean unstructured text from 3M+ arXiv papers.\n•Combined FAISS vector search and SQLite FTS5 keyword matching to improve retrieval precision.\n•Evaluated research gaps using TF-IDF analysis on semantic clUniSys Techers extracted from academic papers.\nMultimodal T racking of Context and T one V ariations for Emotion Inference2026|Playbook\nTech Stack: Python, PyTorch, Hugging Face, BERT, Wav2Vec 2.0, Streamlit, MELD Dataset\n•Trained a multimodal classifier (BERT, Wav2Vec 2.0) for emotion recognition on speech and text.\n•Optimized architecture to track ongoing conversational context for improved model accuracy.\n•Benchmarked on the MELD dataset (13K+ utterances), building pipelines for imbalanced datasets.\n•Deployed a Streamlit pipeline to analyze real-time inference latency and evaluate failure cases.\nExperience\nAutomated Conversion of Handwritten Marks to Excel Spreadsheet2025\nResearch Intern under Dr. Yogesh Gupta\n•Prepared and manually annotated a noisy dataset of handwritten academic documents for fine-tuning.\n•Benchmarked Tesseract, EasyOCR, and PaddleOCR to compare accuracy and analyze failure cases.\n•Built a preprocessing pipeline (denoising, deskewing) to improve robUniSys Techness and automate extraction.\n\nLinks: https://drive.google.com/drive/folders/1B1lKYR9AAN84bc5qDzUuYfa-Sd1Q041m?usp=sharing https://drive.google.com/drive/folders/1MvK1czOa7uEds5cmyN3x_SKWAA2CSwuq?usp=sharing https://drive.google.com/drive/folders/1b3PzGXHuw1dXyRwo-7qkZTPueDlDb4sQ?usp=sharing https://github.com/arjunmalhotra-dev https://www.linkedin.com/in/arjun-malhotra tel:+91-90000-00007",
+    "years_experience": 1.0,
+    "claimed_skills": [
+      "Python",
+      "C++",
+      "Java",
+      "PyTorch",
+      "FastAPI",
+      "React",
+      "Docker",
+      "AWS",
+      "SQL",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP"
+    ],
+    "work_history": [
+      {
+        "company": "Apex University",
+        "title": "Research Intern",
+        "start": "2025-01",
+        "end": null,
+        "summary": "Prepared and annotated noisy dataset of handwritten academic documents. Benchmarked OCR tools and built preprocessing pipeline for extraction."
+      }
+    ],
+    "education": [
+      "B.Tech in Computer Science and Engineering, Apex University, Gurugram, Haryana (2023 – Present)",
+      "Senior Secondary – CBSE (Science), Mount Litera Zee School, Jhansi, Uttar Pradesh (2023)",
+      "Secondary – ICSE, Rani Laxmibai Public School, Jhansi, Uttar Pradesh (2021)"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2026,
+        "role": "SDE Intern",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [],
+    "recruiter_notes": [
+      "Apex University campus drive 2026 (batch of 2027)"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "Python",
+      "assertion": "Used Python in the Research Gap Analyzer project to build a data pipeline parsing 3M+ arXiv papers",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "C++",
+      "assertion": "Listed under Programming Languages in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "Java",
+      "assertion": "Listed under Programming Languages in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "PyTorch",
+      "assertion": "Used PyTorch in the Multimodal Tracking of Context and Tone Variations for Emotion Inference project",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "FastAPI",
+      "assertion": "Used FastAPI in the Research Gap Analyzer project tech stack",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "React",
+      "assertion": "Listed under Frameworks & Libraries in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "Docker",
+      "assertion": "Listed under Databases & Tools in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "AWS",
+      "assertion": "Listed under Databases & Tools in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "SQL",
+      "assertion": "Listed under Programming Languages in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "Deep Learning",
+      "assertion": "Listed under ML & AI in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "NLP",
+      "assertion": "Listed under ML & AI in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c12",
+      "skill": "Machine Learning",
+      "assertion": "Lists Machine Learning on resume",
+      "source": "resume"
+    }
+  ]
+}

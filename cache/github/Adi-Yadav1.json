@@ -1,0 +1,293 @@
+{
+  "available": true,
+  "fetched_at": "2026-09-19T09:33:02.939850+00:00",
+  "username": "Adi-Yadav1",
+  "profile_url": "https://github.com/Adi-Yadav1",
+  "name": "Aditya Yadav",
+  "bio": "\"Aspiring Computer Science Student | 3rd Year B.Tech Student | Passionate Coding Enthusiast \ud83d\ude80\"",
+  "company": null,
+  "location": "Gurgoan, Haryana",
+  "followers": 2,
+  "public_repos": 22,
+  "created_at": "2024-03-26T12:30:22Z",
+  "repos": 21,
+  "forks": 1,
+  "languages": {
+    "Jupyter Notebook": 0.439,
+    "TypeScript": 0.357,
+    "Python": 0.12,
+    "JavaScript": 0.062,
+    "CSS": 0.016,
+    "Java": 0.004,
+    "HTML": 0.002,
+    "Shell": 0.0,
+    "Batchfile": 0.0,
+    "Procfile": 0.0
+  },
+  "last_commit": "2026-07-08T18:08:54Z",
+  "notable_repos": [
+    {
+      "name": "Aarohan.",
+      "url": "https://github.com/Adi-Yadav1/Aarohan.",
+      "language": "TypeScript",
+      "stars": 1,
+      "description": "",
+      "pushed_at": "2026-04-02T07:57:26Z",
+      "topics": []
+    },
+    {
+      "name": "coding-backup",
+      "url": "https://github.com/Adi-Yadav1/coding-backup",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-07-08T18:08:54Z",
+      "topics": []
+    },
+    {
+      "name": "PQC_frontend_",
+      "url": "https://github.com/Adi-Yadav1/PQC_frontend_",
+      "language": "JavaScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-05-05T03:58:35Z",
+      "topics": []
+    },
+    {
+      "name": "PQC",
+      "url": "https://github.com/Adi-Yadav1/PQC",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-05-04T20:19:01Z",
+      "topics": []
+    },
+    {
+      "name": "he-Future-Proof-Digital-Wallet-Blockchain-PQC-",
+      "url": "https://github.com/Adi-Yadav1/he-Future-Proof-Digital-Wallet-Blockchain-PQC-",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-05-01T18:55:33Z",
+      "topics": []
+    },
+    {
+      "name": "PQC_frontend",
+      "url": "https://github.com/Adi-Yadav1/PQC_frontend",
+      "language": "JavaScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-06T11:26:43Z",
+      "topics": []
+    },
+    {
+      "name": "Ayuoi",
+      "url": "https://github.com/Adi-Yadav1/Ayuoi",
+      "language": "TypeScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-02-22T13:58:00Z",
+      "topics": []
+    },
+    {
+      "name": "VideoChat",
+      "url": "https://github.com/Adi-Yadav1/VideoChat",
+      "language": "JavaScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-02-18T14:47:37Z",
+      "topics": []
+    }
+  ],
+  "all_repos": [
+    {
+      "name": "coding-backup",
+      "url": "https://github.com/Adi-Yadav1/coding-backup",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-07-08T18:08:54Z",
+      "topics": []
+    },
+    {
+      "name": "PQC_frontend_",
+      "url": "https://github.com/Adi-Yadav1/PQC_frontend_",
+      "language": "JavaScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-05-05T03:58:35Z",
+      "topics": []
+    },
+    {
+      "name": "PQC",
+      "url": "https://github.com/Adi-Yadav1/PQC",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-05-04T20:19:01Z",
+      "topics": []
+    },
+    {
+      "name": "he-Future-Proof-Digital-Wallet-Blockchain-PQC-",
+      "url": "https://github.com/Adi-Yadav1/he-Future-Proof-Digital-Wallet-Blockchain-PQC-",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-05-01T18:55:33Z",
+      "topics": []
+    },
+    {
+      "name": "PQC_frontend",
+      "url": "https://github.com/Adi-Yadav1/PQC_frontend",
+      "language": "JavaScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-06T11:26:43Z",
+      "topics": []
+    },
+    {
+      "name": "Aarohan.",
+      "url": "https://github.com/Adi-Yadav1/Aarohan.",
+      "language": "TypeScript",
+      "stars": 1,
+      "description": "",
+      "pushed_at": "2026-04-02T07:57:26Z",
+      "topics": []
+    },
+    {
+      "name": "Ayuoi",
+      "url": "https://github.com/Adi-Yadav1/Ayuoi",
+      "language": "TypeScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-02-22T13:58:00Z",
+      "topics": []
+    },
+    {
+      "name": "VideoChat",
+      "url": "https://github.com/Adi-Yadav1/VideoChat",
+      "language": "JavaScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-02-18T14:47:37Z",
+      "topics": []
+    },
+    {
+      "name": "KMRU",
+      "url": "https://github.com/Adi-Yadav1/KMRU",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-02-17T08:07:57Z",
+      "topics": []
+    },
+    {
+      "name": "Adi-Yadav1",
+      "url": "https://github.com/Adi-Yadav1/Adi-Yadav1",
+      "language": null,
+      "stars": 0,
+      "description": "Hello world, This is my profile",
+      "pushed_at": "2025-10-17T15:16:10Z",
+      "topics": []
+    },
+    {
+      "name": "Aarohan_Backend",
+      "url": "https://github.com/Adi-Yadav1/Aarohan_Backend",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-09-20T01:54:57Z",
+      "topics": []
+    },
+    {
+      "name": "Aarohan",
+      "url": "https://github.com/Adi-Yadav1/Aarohan",
+      "language": "TypeScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-09-12T05:29:17Z",
+      "topics": []
+    },
+    {
+      "name": "InsightMD-Automated-Medical-Scan-Analysis",
+      "url": "https://github.com/Adi-Yadav1/InsightMD-Automated-Medical-Scan-Analysis",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-08-22T05:03:07Z",
+      "topics": []
+    },
+    {
+      "name": "project_aqi",
+      "url": "https://github.com/Adi-Yadav1/project_aqi",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-08-04T07:46:26Z",
+      "topics": []
+    },
+    {
+      "name": "Portfolio_website",
+      "url": "https://github.com/Adi-Yadav1/Portfolio_website",
+      "language": "JavaScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-07-11T05:30:33Z",
+      "topics": []
+    },
+    {
+      "name": "Monthly_per_captial_income",
+      "url": "https://github.com/Adi-Yadav1/Monthly_per_captial_income",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-05-14T18:29:30Z",
+      "topics": []
+    },
+    {
+      "name": "FireBaseAuth",
+      "url": "https://github.com/Adi-Yadav1/FireBaseAuth",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-05-05T15:26:22Z",
+      "topics": []
+    },
+    {
+      "name": "Finance-AI",
+      "url": "https://github.com/Adi-Yadav1/Finance-AI",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-02-20T10:36:25Z",
+      "topics": []
+    },
+    {
+      "name": "AI-in-Finance",
+      "url": "https://github.com/Adi-Yadav1/AI-in-Finance",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-02-19T09:28:32Z",
+      "topics": []
+    },
+    {
+      "name": "Stone-Paper-Scissors-Game",
+      "url": "https://github.com/Adi-Yadav1/Stone-Paper-Scissors-Game",
+      "language": "Java",
+      "stars": 0,
+      "description": "This repository contains a simple implementation of the classic \"Stone Paper Scissors\" game in Java. The game allows a user to play against the computer, providing a fun way to practice programming and understand basic game logic.",
+      "pushed_at": "2024-11-05T16:06:17Z",
+      "topics": []
+    },
+    {
+      "name": "weather-App-",
+      "url": "https://github.com/Adi-Yadav1/weather-App-",
+      "language": "HTML",
+      "stars": 0,
+      "description": "This Weather App is a simple, user-friendly tool for quickly checking the current weather conditions in any city worldwide. Built using HTML, CSS, and JavaScript, the app uses the OpenWeatherMap API to fetch real-time data, including temperature, humidity, and wind speed.",
+      "pushed_at": "2024-11-05T15:49:56Z",
+      "topics": []
+    }
+  ]
+}

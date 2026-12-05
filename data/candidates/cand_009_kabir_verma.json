@@ -1,0 +1,155 @@
+{
+  "id": "cand_009_kabir_verma",
+  "name": "Kabir Verma",
+  "resume_file": "230C2030171_Aditya Yadav.pdf",
+  "aliases": [
+    "Kabir V.",
+    "K. Verma"
+  ],
+  "email": "kabir.verma@example.com",
+  "current_title": "App Developer",
+  "location": "Uttar Pradesh, India",
+  "handles": {
+    "github": "kabirverma-dev",
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/kabir-verma"
+  },
+  "resume": {
+    "raw_text": "Kabir Verma\nBTECH CSE — Cyber Security — 2027\n+91-90000-00009 — kabir.verma@example.com — LinkedIn — GitHub\nPortfolio: Portfolio — Engineering Playbook — Change Blueprint\nEducation\nBTECH, CSE 2023 – 2027\nCGPA: 7.94\n12th / Higher Secondary CBSE / Uttar Pradesh\nScience Percentage: 68.4\n10th / Secondary CBSE / Uttar Pradesh\nPercentage: 79.2\nSkills\nProgramming Languages: Python, Bash, C++, Java, JavaScript\nFrameworks & Libraries: React, React Native, Nmap, Metasploit, BeautifulSoup\nDatabases & Tools: MySQL, MongoDB, Git, Docker, Linux\nConcepts: OOP, REST APIs, Agile Development, System Design Basics\nProjects\nPost-Quantum Secure Blockchain W alletJan 2026 – April 2026 — Demo — Playbook\nTech: Python, Flask, Post-Quantum Cryptography (Lamport), SHA-256, CUniSys Techom Blockchain, CLI\n•Developed a post-quantum secure blockchain wallet using Lamport hash-based digital signatures to\nprotect transactions and blocks against quantum computing attacks.\n•Implemented a cUniSys Techom mini blockchain with PQC-signed blocks, persistent ledger storage, and secu-\nrity analysis comparing ECC and post-quantum cryptography.\nAarohan – AI Sports Analytics PlatformAugUniSys Tech 2025 – September 2025 — Demo — Playbook\nTech: React Native, Python, Django REST, MediaPipe, TensorFlow Lite, REST APIs, Cloud Backend\n•Built an offline AI-powered fitness and sports platform using pose detection for athlete assessment.\n•Implemented centralized sports management with digital registration and competition tracking.\nInternship / T raining\nUniSys Tech AR TApp DeveloperJune 2025 - Jul 2025\n•Developed the complete mobile application using React Native, including UI/UX design, navigation\nflow, state management, and API integration..\n•Utilized Git for version control to support team collaboration and streamlined deployment workflow\nZETHET AALGORITHMAI INTERN–FINANCE SECTORMarch 2025 - AugUniSys Tech 2025\n•Assisted in integrating ESG principles into AI-driven micro-finance, promoting sUniSys Techainable and re-\nsponsible lending.\n•Supported the implementation of AI-driven KYC and AML checks, enhancing compliance and re-\nducing onboarding time..\nAchievements & Responsibilities\n•Secured 1st position in DevExpo, a hackathon organized by the Google Developer Student Club\n(GDSC) at Netaji Subhas University of Technology (NSUT).\n•Awarded 1st position for excellence in AI applications in finance, including financial analysis, risk\nprediction, and machine learning model development.\n•Secured 3rd place in HackSmart: Code India Forward, a hackathon organized by Amazon Web\nServices (AWS) in collaboration with Battery Smart.\n•Secured First Position in the MedTech track at a 54-hour Hackathon held at K.R. Mangalam Uni-\nversity\n\nLinks: https://docs.google.com/document/d/1Ay168qxnme00RtKhC2qWgwoO3DdKetj5/edit?usp=sharing&ouid=113+91-90+91-90000-00009847380&rtpof=true&sd=true https://docs.google.com/document/d/1b3r5T6uO3HqvvwJx2mYTYsXPr0uU16Oh/edit?usp=sharing&ouid=113+91-90+91-90000-00009847380&rtpof=true&sd=true https://docs.google.com/document/d/1xwPkxtpDGKej3OQJdeY7lZrMkwzzBND3/edit?usp=sharing&ouid=113+91-90+91-90000-00009847380&rtpof=true&sd=true https://github.com/kabirverma-dev https://github.com/kabirverma-dev/Aarohan. https://github.com/kabirverma-dev/Ayuoi https://www.linkedin.com/in/kabir-verma",
+    "years_experience": 0.0,
+    "claimed_skills": [
+      "Python",
+      "Bash",
+      "C++",
+      "Java",
+      "JavaScript",
+      "React",
+      "React Native",
+      "Docker",
+      "Linux",
+      "MySQL",
+      "MongoDB",
+      "Flask"
+    ],
+    "work_history": [
+      {
+        "company": "UniSys Tech",
+        "title": "App Developer",
+        "start": "2025-06",
+        "end": "2025-07",
+        "summary": "Developed the complete mobile application using React Native, including UI/UX design, navigation flow, state management, and API integration."
+      },
+      {
+        "company": "ZetaFin",
+        "title": "AI Intern - Finance Sector",
+        "start": "2025-03",
+        "end": "2025-08",
+        "summary": "Assisted in integrating ESG principles into AI-driven micro-finance and supported the implementation of AI-driven KYC and AML checks."
+      }
+    ],
+    "education": [
+      "BTECH, CSE 2023 – 2027",
+      "12th / Higher Secondary CBSE / Uttar Pradesh",
+      "10th / Secondary CBSE / Uttar Pradesh"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2026,
+        "role": "Security Intern",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [
+      {
+        "title": "Port Scanner & Recon Toolkit",
+        "stack": [
+          "Python",
+          "Nmap",
+          "Bash"
+        ],
+        "description": "Automated recon scripts wrapping Nmap with report generation"
+      }
+    ],
+    "recruiter_notes": [
+      "Cyber-security specialisation; NAME COLLISION with cand_010 — verify by email"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "Python",
+      "assertion": "Developed a post-quantum secure blockchain wallet using Python and Flask",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "Bash",
+      "assertion": "Listed Bash under programming languages in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "C++",
+      "assertion": "Listed C++ under programming languages in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "Java",
+      "assertion": "Listed Java under programming languages in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "JavaScript",
+      "assertion": "Listed JavaScript under programming languages in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "React",
+      "assertion": "Listed React under frameworks and libraries in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "React Native",
+      "assertion": "Developed the complete mobile application using React Native during the UniSys Tech AR TApp Developer internship",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "Docker",
+      "assertion": "Listed Docker under databases and tools in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "Linux",
+      "assertion": "Listed Linux under databases and tools in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "MySQL",
+      "assertion": "Listed MySQL under databases and tools in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "MongoDB",
+      "assertion": "Listed MongoDB under databases and tools in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c12",
+      "skill": "Flask",
+      "assertion": "Used Flask for the Post-Quantum Secure Blockchain Wallet project",
+      "source": "resume"
+    }
+  ]
+}

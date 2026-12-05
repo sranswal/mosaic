@@ -1,0 +1,131 @@
+{
+  "id": "cand_013_dev_kulkarni",
+  "name": "Dev Kulkarni",
+  "resume_file": "230C2030271_Aditya Agrawal.pdf",
+  "aliases": [
+    "Dev K.",
+    "D. Kulkarni"
+  ],
+  "email": "dev.kulkarni@example.com",
+  "current_title": "Web Development Intern",
+  "location": "India",
+  "handles": {
+    "github": "devkulkarni-dev",
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/dev-kulkarni"
+  },
+  "resume": {
+    "raw_text": "Dev Kulkarni\nB.Tech in Computer Science | 2027\n+91-90000-00013 | dev.kulkarni@example.com | LinkedIn | GitHub\nPortfolio | Engineering Playbook | Change Blueprint\nEducation\nB.Tech in Computer Science, School of Engineering & Technology 2023–2027\nCGPA: 7.95/10.0 | SGPA (Latest Semester): 9.26/10.0\n12th (Senior Secondary), Rajasthan Board 2022\nScience Stream | 86.40%\n10th (Secondary), Rajasthan Board 2020\n90.17%\nSkills\nProgramming: Python, SQL, JavaScript, C++\nF rameworks/Libraries: FastAPI, Node.js, Streamlit, NumPy, Pandas\nDatabases: MongoDB, Pinecone, ChromaDB\nT ools: Git, GitHub, VS Code, Jupyter Notebook\nCore Concepts: Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks\nProjects\nSehatSaathi Jan 2026 - May 2026\nTech: FastAPI, React Native, MongoDB, GPT OSS-120B, Sarvam AI STT, Twilio API\n• Developed an AI-powered healthcare assistant that converts doctor-patient conversations into struc-\ntured clinical documentation.\n• Built multilingual speech-to-text pipelines supporting 20+ languages with multi-speaker separation.\n• Extracted symptoms, diagnoses, medications, and follow-up recommendations using LLM-based rea-\nsoning.\nAI CUniSys Techomer Support Chatbot for E-Commerce Jan 2026 - May 2026\nTech: FastAPI, MCP, ChromaDB, MongoDB, Gemma 2B, GPT OSS-120B, QLoRA\n• Built a Hybrid RAG-powered cUniSys Techomer support chatbot for handling product and order-related\nqueries.\n• Combined semantic search, contextual order retrieval, and LLM-generated personalized responses.\n• Implemented JSON-based orchestration and lightweight safety guardrails for reliable interactions.\n• Evaluated chatbot quality using ROUGE, BLEU, latency, and keyword recall metrics.\nUniGuide AI – Hybrid RAG Assistant for BMU Jan 2026 - May 2026\nTech: Python, FastAPI, ChromaDB, MiniLM, Hybrid Retrieval, Trafilatura, GPT OSS-120B\n• Developed a university assistant capable of retrieving information from 1200+ webpages using Hybrid\nRAG.\n• Improved retrieval quality by combining semantic search with keyword-based matching..\n• Automated webpage synchronization and vector indexing for continuously updated knowledge re-\ntrieval.\nInternship\nEduSpark (Web Development Intern) May 2025 – Jul 2025\n• Built a full-stack e-commerce platform using MongoDB, Express.js, and Node.js, implementing secure\nauthentication, product management, and RESTful APIs for seamless frontend–backend communica-\ntion.\n\nLinks: https://1drv.ms/w/c/9387f4888bde948d/IQARqmiLuZ5_R6znsZEevGApAQwenVwlB0ZhN40lVdl9rZw?e=7u9R9J https://1drv.ms/w/c/9387f4888bde948d/IQCENQcK5S3jS5k-ZpIeT5HBAVe0By60aa_027cPhXb0DB4?e=9pX9Qa https://1drv.ms/w/c/9387f4888bde948d/IQD4tzk_elytQ6qJ61u_PIGDAaCt9e00_rel1YsnNQNQnbc?e=kEaUER https://github.com/devkulkarni-dev https://www.linkedin.com/in/dev-kulkarni",
+    "years_experience": 0.2,
+    "claimed_skills": [
+      "Python",
+      "SQL",
+      "JavaScript",
+      "C++",
+      "FastAPI",
+      "Node.js",
+      "MongoDB",
+      "ChromaDB",
+      "React Native",
+      "Pandas",
+      "NumPy"
+    ],
+    "work_history": [
+      {
+        "company": "EduSpark",
+        "title": "Web Development Intern",
+        "start": "2025-05",
+        "end": "2025-07",
+        "summary": "Built a full-stack e-commerce platform using MongoDB, Express.js, and Node.js with secure authentication and RESTful APIs."
+      }
+    ],
+    "education": [
+      "B.Tech in Computer Science, School of Engineering & Technology 2023–2027",
+      "12th (Senior Secondary), Rajasthan Board 2022",
+      "10th (Secondary), Rajasthan Board 2020"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2026,
+        "role": "SDE Intern",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [],
+    "recruiter_notes": [
+      "Apex University campus drive 2026 (batch of 2027)"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "Python",
+      "assertion": "Used Python in UniGuide AI as part of the tech stack for developing a hybrid RAG assistant",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "SQL",
+      "assertion": "Claimed SQL under Programming skills in the resume",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "JavaScript",
+      "assertion": "Claimed JavaScript under Programming skills in the resume",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "C++",
+      "assertion": "Claimed C++ under Programming skills in the resume",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "FastAPI",
+      "assertion": "Used FastAPI in SehatSaathi and AI CUniSys Techomer Support Chatbot for backend development",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "Node.js",
+      "assertion": "Built a full-stack e-commerce platform using Node.js during the Web Development Internship at EduSpark",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "MongoDB",
+      "assertion": "Used MongoDB in SehatSaathi and EduSpark internship for backend data storage",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "ChromaDB",
+      "assertion": "Used ChromaDB in AI CUniSys Techomer Support Chatbot and UniGuide AI for vector indexing and hybrid RAG",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "React Native",
+      "assertion": "Used React Native as part of the tech stack for the SehatSaathi project",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "Pandas",
+      "assertion": "Claimed Pandas under Frameworks/Libraries in the resume",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "NumPy",
+      "assertion": "Claimed NumPy under Frameworks/Libraries in the resume",
+      "source": "resume"
+    }
+  ]
+}

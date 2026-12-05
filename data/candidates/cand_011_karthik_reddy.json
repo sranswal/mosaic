@@ -1,0 +1,129 @@
+{
+  "id": "cand_011_karthik_reddy",
+  "name": "Karthik Reddy",
+  "resume_file": "230C2030194_A K Abhiram Annamneedy.pdf",
+  "aliases": [
+    "Karthik R.",
+    "K. Reddy"
+  ],
+  "email": "karthik.reddy@example.com",
+  "current_title": "Data Scientist Intern",
+  "location": "",
+  "handles": {
+    "github": "karthikreddy-dev",
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/karthik-reddy"
+  },
+  "resume": {
+    "raw_text": "Karthik Reddy\nB.Tech — Data Science & Artificial Intelligence — 2027\n+91-90000-00011 — karthik.reddy@example.com — Reddy AK — Reddy AK\nPortfolio: Portfolio — Engineering Playbook — Change Blueprint\nEducation\nB.Tech, Data Science & Artificial Intelligence 2023 – 2027\nPercentage / CGPA: 6.1 CGPA\n12th / Higher Secondary Andhra Pradesh board of intermediate education\nPercentage: 84.8 Stream (Science)%\n10th / Secondary Andhra Pradesh board of secondary education\nPercentage: 100%\nSkills\nProgramming Languages: Python, C++, Java, HTML, CSS, SQL\nFrameworks & Libraries: Pandas, NumPy, Scikit-learn, TensorFlow\nDatabases & Tools: Git, GitHub, VS Code, IoT, Microcontrollers\nConcepts: OOP, Data Structures, Machine Learning Basics\nProjects\nPIXTRACEAug 2025 – Dec 2025 — Demo — Playbook\nTech: Python\n•Built a face-recognition system that scans a user’s face and retrieves matching photos.\n•Implemented face detection and similarity matching to organize images by individual.\nRFID Door Lock SystemJuly 2024 – Nov 2024 — Demo — Playbook\nTech: IoT, Microcontroller, C++\n•Designed an authentication system integrating an RFID reader for real-time door control.\n•Implemented secure access logic to streamline entry for residential and commercial use.\nBird Migration Prediction SystemJuly 2024–November 2024 — Demo — Playbook\nTech: Python, LSTM, Random Forest, KNN\n•Developed a predictive model using machine learning to analyze bird migration patterns.\n•Incorporated geospatial and temporal data to forecast future locations and movements.\n•Utilized LSTM and Random Forest algorithms to ensure high prediction accuracy for ecological\nresearch.\nInternship / T raining\nINNODA T A TICS(Data Scientist Intern)June 2025 - Aug 2025\n•Built multilingual NLP pipelines for topic modeling and anomaly detection to flag high-risk content.\n•Automated real-time risk scoring and dashboards, reducing manual review efforts by over 70%.\nAchievements & Responsibilities\n•Hackathon Participant – Built innovative solutions at Hack BMU 6.0 as part of a team.\n\nLinks: https://docs.google.com/document/d/15vo92VHDEOX-ujeXmlv23M6Nw0_QPuGpa0lLRLF2pF4/edit?usp=sharing https://docs.google.com/document/d/1G5ddfFULzYlpVUvnbm4uY8Lwej3ImtTCG35JkMHB5_M/edit?usp=sharing https://docs.google.com/document/d/1ZyHgkT5ezTB70NtP-F6jK19ZuIC8YzFCbZwsbssBxqM/edit?usp=sharing https://github.com/karthikreddy-dev https://www.linkedin.com/in/karthik-reddy",
+    "years_experience": 0.0,
+    "claimed_skills": [
+      "Python",
+      "C++",
+      "Java",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "TensorFlow",
+      "IoT",
+      "Machine Learning",
+      "Data Structures"
+    ],
+    "work_history": [
+      {
+        "company": "DataPulse Analytics",
+        "title": "Data Scientist Intern",
+        "start": "2025-06",
+        "end": "2025-08",
+        "summary": "Built multilingual NLP pipelines for topic modeling and anomaly detection. Automated real-time risk scoring and dashboards, reducing manual review efforts by over 70%."
+      }
+    ],
+    "education": [
+      "B.Tech, Data Science & Artificial Intelligence, 2023 – 2027"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2026,
+        "role": "SDE Intern",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [],
+    "recruiter_notes": [
+      "Apex University campus drive 2026 (batch of 2027)"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "Python",
+      "assertion": "Built a face-recognition system using Python in PIXTRACE from Aug 2025 to Dec 2025",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "C++",
+      "assertion": "Designed an RFID Door Lock System using C++ from July 2024 to Nov 2024",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "Java",
+      "assertion": "Claimed Java proficiency under Programming Languages in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "SQL",
+      "assertion": "Claimed SQL proficiency under Programming Languages in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "Pandas",
+      "assertion": "Claimed Pandas proficiency under Frameworks & Libraries in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "NumPy",
+      "assertion": "Claimed NumPy proficiency under Frameworks & Libraries in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "Scikit-learn",
+      "assertion": "Claimed Scikit-learn proficiency under Frameworks & Libraries in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "TensorFlow",
+      "assertion": "Claimed TensorFlow proficiency under Frameworks & Libraries in the skills section",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "IoT",
+      "assertion": "Designed an authentication system integrating an RFID reader for real-time door control using IoT from July 2024 to Nov 2024",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "Machine Learning",
+      "assertion": "Developed a predictive model using machine learning to analyze bird migration patterns from July 2024 to November 2024",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "Data Structures",
+      "assertion": "Claimed Data Structures proficiency under Concepts in the skills section",
+      "source": "resume"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "cand_005_priya_kapoor",
+  "name": "Priya Kapoor",
+  "aliases": [
+    "Priya K.",
+    "P. Kapoor"
+  ],
+  "email": "priya.kapoor@example.com",
+  "current_title": "Software Engineer",
+  "location": "Kanpur",
+  "handles": {
+    "github": null,
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/priya-kapoor"
+  },
+  "resume": {
+    "raw_text": "Priya Kapoor \n+91-90000-00005 | priya.kapoor@example.com | LinkedIn \nPROFESSIONAL SUMMARY \nSoftware engineer with a B.Tech in Computer Science and ~2 years of professional experience building secure, scalable Java-\nbased solutions. Hands-on with full SDLC, Agile/Scrum delivery, microservices architecture, and cloud-native deployment using \nDocker, Kubernetes, and Azure. Passionate about clean, well-documented, testable code. \nCORE COMPETENCIES \nLanguages: Java, C++, C \nFrameworks: Spring Boot, Spring AI \nAgile/Scrum: Scrum ceremonies, sprint planning, estimation \nCI/CD & DevOps: Docker, Kubernetes, Azure, Git, Kafka, RabbitMQ \nDatabases: SQL Server, PostgreSQL \nPlatforms/OS: Linux \nTools: REST APIs, Swagger, Redis, SymmetricDS, SSMS, DBeaver \nPROFESSIONAL EXPERIENCE \nSoftware Engineer – VeriRisk Technologies Pvt. Ltd. June 2024 – Present \nContributed to Agile/Scrum software development lifecycle — from requirement analysis and design to implementation, testing, \nand deployment of secure financial compliance solutions. \n• Upgraded RESTful APIs for real-time transaction monitoring, managing 20+ data elements per transaction; improved risk-\nscore accuracy by 18% and reduced false positives by 22%, demonstrating secure, testable code practices. \n• Integrated sanction screening APIs into the alert -generation pipeline, enabling automated eligibility asses sment and \nflagging 500+ potentially fraudulent transactions within the first month of deployment. \n• Developed a CRMS pre-staging application that automates risk-score calculations; improved decision-making speed by \n40% — designed with scalability and operational efficiency in mind. \n• Built a real-time payment fraud detection system using Redis and Kafka for pre - and post-authorization flows; flags 85% \nof rule breaches and triggers alerts in Visual Investigator, enhancing end-user experience. \n• Collaborated with cross-functional Scrum teams to define requirements, estimate effort, and contribute to architectural \ndecisions across multiple software projects. \n• Wrote well -documented, modular code and participated in code reviews, knowledge -sharing sessions, and sprint \nretrospectives to continuously improve team output. \nKEY PROJECTS \nFraud Accelerator — Real-Time Fraud Detection Platform \n• Developed scalable microservices for a real-time fraud detection platform; contributed to requirement analysis, end-to-end \nsolution design, and architectural discussions within an Agile team. \n• Implemented full processing flow including cUniSys Techomer segment anal ysis, profiling score computation, and rule -breach \nevaluation — with a focus on performance, scalability, and deployment readiness. \nStriveo — AI-Powered Learning & Development Platform \n• Designed and launched a full -stack L&D platform with maker –checker workflows for controlled content management, \nintegrating LLMs via Spring AI for real-time conversational user interactions. \n• End-to-end ownership: requirement definition, software design, implementation, testing, and delivery — aligned with full \nSDLC principles. \nSanction List Load — Automated Compliance Pipeline \n• Engineered an automated Sanction List Load process using APIs and ETS methodology, cutting manual update time by \n93% and reducing compliance violations by 15% via real-time global sanctions list synchronisation. \n• Implemented XML data extraction and mapping to a predefined data model, ensuring accuracy and integration with \ndownstream compliance components. \nEDUCATION \nB.Tech – Computer Science & Engineering – Harcourt Butler Technical University 2020 – 2024 \nACHIEVEMENTS & CERTIFICATIONS \n• Secured overall rank 32 in TechGig Geek Goddess 2024 — national competitive programming contest. \n• Secured college rank 25 and All India rank 1205 in CodeKaze Sept'24. \n• Certified Postman API Student Expert — validated expertise in API design, testing, and documentation. \n\nLinks: https://www.linkedin.com/in/priya-kapoor",
+    "years_experience": 2.0,
+    "claimed_skills": [
+      "Java",
+      "C++",
+      "C",
+      "Spring Boot",
+      "Spring AI",
+      "Agile/Scrum",
+      "Docker",
+      "Kubernetes",
+      "Azure",
+      "Kafka",
+      "RabbitMQ",
+      "SQL Server"
+    ],
+    "work_history": [
+      {
+        "company": "VeriRisk Technologies Pvt. Ltd.",
+        "title": "Software Engineer",
+        "start": "2024-06",
+        "end": null,
+        "summary": "Contributed to Agile/Scrum software development lifecycle — from requirement analysis and design to implementation, testing, and deployment of secure financial compliance solutions."
+      }
+    ],
+    "education": [
+      "B.Tech – Computer Science & Engineering – Harcourt Butler Technical University",
+      "2020-2024"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2025,
+        "role": "Java Developer",
+        "stage_reached": "Screening",
+        "outcome": "Withdrawn",
+        "feedback": null
+      },
+      {
+        "year": 2026,
+        "role": "Backend Engineer I",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [
+      {
+        "title": "Fraud Detection Microservice",
+        "stack": [
+          "Java",
+          "Spring Boot",
+          "Kafka"
+        ],
+        "description": "Real-time transaction scoring service consuming Kafka streams"
+      }
+    ],
+    "recruiter_notes": [
+      "Withdrew in 2025 citing counter-offer"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "Java",
+      "assertion": "~2 years of professional experience building secure, scalable Java-based solutions",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "C++",
+      "assertion": "Hands-on with full SDLC, Agile/Scrum delivery, microservices architecture, and cloud-native deployment using Docker, Kubernetes, and Azure",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "Spring Boot",
+      "assertion": "Developed scalable microservices for a real-time fraud detection platform; contributed to requirement analysis, end-to-end solution design, and architectural discussions within an Agile team",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "Spring AI",
+      "assertion": "Designed and launched a full-stack L&D platform with maker–checker workflows for controlled content management, integrating LLMs via Spring AI for real-time conversational user interactions",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "Agile/Scrum",
+      "assertion": "Contributed to Agile/Scrum software development lifecycle — from requirement analysis and design to implementation, testing, and deployment of secure financial compliance solutions",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "Docker",
+      "assertion": "Hands-on with full SDLC, Agile/Scrum delivery, microservices architecture, and cloud-native deployment using Docker, Kubernetes, and Azure",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "Kubernetes",
+      "assertion": "Hands-on with full SDLC, Agile/Scrum delivery, microservices architecture, and cloud-native deployment using Docker, Kubernetes, and Azure",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "Azure",
+      "assertion": "Hands-on with full SDLC, Agile/Scrum delivery, microservices architecture, and cloud-native deployment using Docker, Kubernetes, and Azure",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "Kafka",
+      "assertion": "Built a real-time payment fraud detection system using Redis and Kafka for pre- and post-authorization flows; flags 85% of rule breaches and triggers alerts in Visual Investigator",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "RabbitMQ",
+      "assertion": "Built a real-time payment fraud detection system using Redis and Kafka for pre- and post-authorization flows; flags 85% of rule breaches and triggers alerts in Visual Investigator",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "SQL Server",
+      "assertion": "Contributed to Agile/Scrum software development lifecycle — from requirement analysis and design to implementation, testing, and deployment of secure financial compliance solutions",
+      "source": "resume"
+    },
+    {
+      "id": "c12",
+      "skill": "C",
+      "assertion": "Lists C on resume",
+      "source": "resume"
+    }
+  ],
+  "resume_file": "VaishaliVerma_Java_R0328535.pdf"
+}

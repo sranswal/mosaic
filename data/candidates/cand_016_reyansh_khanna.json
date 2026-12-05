@@ -1,0 +1,109 @@
+{
+  "id": "cand_016_reyansh_khanna",
+  "name": "Reyansh Khanna",
+  "resume_file": "230C2030309_Aaryan Masson.pdf",
+  "aliases": [
+    "Reyansh K.",
+    "R. Khanna"
+  ],
+  "email": "reyansh.khanna@example.com",
+  "current_title": "IT Support Intern",
+  "location": "Delhi, India",
+  "handles": {
+    "github": null,
+    "leetcode": null,
+    "linkedin_url": null
+  },
+  "resume": {
+    "raw_text": "Reyansh Khanna\nIT Support Intern — Identity, Endpoint & Service Operations\n+91-90000-00016|reyansh.khanna@example.com|LinkedIn|GitHub\nSummary\nComputer Science undergraduate with hands-on experience in Linux system administration, access control and\nencryption fundamentals, cross-platform testing, and IT support automation. Skilled in Python and Bash scripting for\nadministrative and support tooling, with academic grounding in identity and access concepts (PKI, digital signatures,\nRBAC principles, symmetric/asymmetric encryption). Track record of automating user support workflows and\ndiagnosing issues across web and mobile platforms to maintain system reliability.\nEducation\nApex UniversityAug 2023 – Dec 2027\nB.Tech in Computer Science — Specialization: Cybersecurity, DevOps & Cloud — CGPA: 6.81/10.0\nDarshan Academy, DelhiCBSE\nSenior Secondary: 89% — Secondary: 76.6%\nSkills\nIAM & Security Fundamentals: RBAC Principles, PKI, Digital Signatures, Symmetric/Asymmetric Encryption,\nSecure Authentication Protocols, Access Control Design\nEndpoint & System Management: Cross-Platform Testing (Windows, Linux), Shell Scripting, System\nPerformance & Compatibility Testing, Docker\nIT Service Operations: Automated Support Workflow Design, Manual QA & Issue Diagnosis, Networking\nFundamentals, Git-Based Change Management, Technical Documentation\nProgramming & Tools: Python, Bash, C++, SQL, Git, GitHub, Java, JavaScript\nExperience\nEduSpark Jun 2025 – Jul 2025\nSoftware Development Engineer Intern\n• Reduced first-line support volume by designing and deploying an automated BERT-powered support chatbot\n(Python, React.js), streamlining query resolution for the student user base.\n• Improved system reliability by rebuilding the production website alongside the engineering team, using Git-based\nversion control and structured change management.\n• Enhanced cross-device user experience by engineering a responsive Student Dashboard in Kotlin, validated through\ndevice-level performance and compatibility testing.\n• Diagnosed and resolved software defects across web and mobile builds through systematic manual QA, ensuring\nstable releases; recognized with a 12,000 INR performance stipend.\nProjects\nSentinel: Cyber Threat Intelligence System|Python, IPsec, RSA, Threat Intelligence2025\n• Enforced secure authentication and data-in-transit protection by implementing IPsec and RSA-based encryption\nprotocols, applying core access-control principles.\n• Improved visibility into unauthorized access attempts by building an automated pipeline for real-time threat\nmonitoring and analysis.\nLanguage Nest India — Live Production Deployment|React.js, Tailwind CSS, Vercel, CI/CDJul 2026\n• Maintained continuous uptime by independently owning end-to-end deployment, hosting, and monitoring for the live\nclient-facing site languagenestindia.com.\n• Built a responsive front-end with conditional routing logic for a multi-step onboarding survey.\nSynapseIR: Dialogue-based Refinement IR System|Python, S-BERT, TF-IDF, NLP2025\n• Improved search relevance by engineering a hybrid retrieval pipeline combining TF-IDF and S-BERT embeddings.\n• Increased result precision through an iterative refinement loop for narrowing results via natural language dialogue.\nAchievements & Responsibilities\nSmart India Hackathon 2023 Finalist: Created a web solution for ship route optimization.\nExecutive Committee Member: Wellness Fight Club, BMU (2023–Present).\nClub Activity Management Panel: In charge of 25 College Clubs and manage and organise 250+ Events, also get\nthe part of college central team, BMU (2025–2026).\n\nLinks: https://languagenestindia.com",
+    "years_experience": 0.5,
+    "claimed_skills": [
+      "Python",
+      "Bash",
+      "Linux",
+      "Docker",
+      "React",
+      "SQL",
+      "Cybersecurity",
+      "System Administration"
+    ],
+    "work_history": [
+      {
+        "company": "EduSpark",
+        "title": "Software Development Engineer Intern",
+        "start": "2025-06",
+        "end": "2025-07",
+        "summary": "Reduced support volume with a BERT chatbot, rebuilt production website with Git, engineered a Student Dashboard in Kotlin, and performed manual QA."
+      }
+    ],
+    "education": [
+      "Apex University - B.Tech in Computer Science (2023 - 2027)",
+      "Darshan Academy, Delhi - CBSE Senior Secondary"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2026,
+        "role": "IT Support Intern",
+        "stage_reached": "Interview",
+        "outcome": "In Progress",
+        "feedback": "Clear on Linux administration and access-control fundamentals. Scripting practical. Limited networking depth."
+      }
+    ],
+    "projects": [],
+    "recruiter_notes": [
+      "Applied to IT operations track, not SDE"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "Python",
+      "assertion": "Used Python to design and deploy an automated BERT-powered support chatbot and built hybrid retrieval pipelines.",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "Bash",
+      "assertion": "Skilled in Bash scripting for administrative and support tooling.",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "Linux",
+      "assertion": "Hands-on experience in Linux system administration and cross-platform testing.",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "Docker",
+      "assertion": "Listed under Endpoint & System Management skills.",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "React",
+      "assertion": "Used React.js in building an automated support chatbot and front-end development.",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "SQL",
+      "assertion": "Listed under Programming & Tools skills.",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "Cybersecurity",
+      "assertion": "Pursuing B.Tech in Computer Science with a specialization in Cybersecurity, DevOps & Cloud, alongside implementing IPsec and RSA-based encryption protocols in Sentinel.",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "System Administration",
+      "assertion": "Hands-on experience in Linux system administration, access control, and encryption fundamentals.",
+      "source": "resume"
+    }
+  ]
+}

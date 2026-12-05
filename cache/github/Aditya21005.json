@@ -1,0 +1,248 @@
+{
+  "available": true,
+  "fetched_at": "2026-09-19T09:34:00.478880+00:00",
+  "username": "Aditya21005",
+  "profile_url": "https://github.com/Aditya21005",
+  "name": "Aditya Singh",
+  "bio": null,
+  "company": null,
+  "location": null,
+  "followers": 0,
+  "public_repos": 17,
+  "created_at": "2025-06-24T06:50:34Z",
+  "repos": 16,
+  "forks": 1,
+  "languages": {
+    "TypeScript": 0.293,
+    "Vue": 0.265,
+    "Python": 0.259,
+    "Jupyter Notebook": 0.168,
+    "JavaScript": 0.013,
+    "PowerShell": 0.001,
+    "CSS": 0.0,
+    "Dockerfile": 0.0,
+    "Batchfile": 0.0,
+    "HTML": 0.0
+  },
+  "last_commit": "2026-07-06T21:41:28Z",
+  "notable_repos": [
+    {
+      "name": "DevTrack",
+      "url": "https://github.com/Aditya21005/DevTrack",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-07-06T21:41:28Z",
+      "topics": []
+    },
+    {
+      "name": "PRJ3-Final",
+      "url": "https://github.com/Aditya21005/PRJ3-Final",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-28T23:21:08Z",
+      "topics": []
+    },
+    {
+      "name": "DistilGPT-LoRA-Tuned",
+      "url": "https://github.com/Aditya21005/DistilGPT-LoRA-Tuned",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-28T21:50:42Z",
+      "topics": []
+    },
+    {
+      "name": "PRJ3",
+      "url": "https://github.com/Aditya21005/PRJ3",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-28T20:13:55Z",
+      "topics": []
+    },
+    {
+      "name": "GenAI-Final",
+      "url": "https://github.com/Aditya21005/GenAI-Final",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-28T19:45:27Z",
+      "topics": []
+    },
+    {
+      "name": "QA-Chatbot",
+      "url": "https://github.com/Aditya21005/QA-Chatbot",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-14T17:53:41Z",
+      "topics": []
+    },
+    {
+      "name": "GenAi",
+      "url": "https://github.com/Aditya21005/GenAi",
+      "language": "JavaScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-12T10:41:08Z",
+      "topics": []
+    },
+    {
+      "name": "Gen_AI_Assignment1-2",
+      "url": "https://github.com/Aditya21005/Gen_AI_Assignment1-2",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-06T08:10:10Z",
+      "topics": []
+    }
+  ],
+  "all_repos": [
+    {
+      "name": "DevTrack",
+      "url": "https://github.com/Aditya21005/DevTrack",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-07-06T21:41:28Z",
+      "topics": []
+    },
+    {
+      "name": "PRJ3-Final",
+      "url": "https://github.com/Aditya21005/PRJ3-Final",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-28T23:21:08Z",
+      "topics": []
+    },
+    {
+      "name": "DistilGPT-LoRA-Tuned",
+      "url": "https://github.com/Aditya21005/DistilGPT-LoRA-Tuned",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-28T21:50:42Z",
+      "topics": []
+    },
+    {
+      "name": "PRJ3",
+      "url": "https://github.com/Aditya21005/PRJ3",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-28T20:13:55Z",
+      "topics": []
+    },
+    {
+      "name": "GenAI-Final",
+      "url": "https://github.com/Aditya21005/GenAI-Final",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-28T19:45:27Z",
+      "topics": []
+    },
+    {
+      "name": "QA-Chatbot",
+      "url": "https://github.com/Aditya21005/QA-Chatbot",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-14T17:53:41Z",
+      "topics": []
+    },
+    {
+      "name": "GenAi",
+      "url": "https://github.com/Aditya21005/GenAi",
+      "language": "JavaScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-12T10:41:08Z",
+      "topics": []
+    },
+    {
+      "name": "Gen_AI_Assignment1-2",
+      "url": "https://github.com/Aditya21005/Gen_AI_Assignment1-2",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-06T08:10:10Z",
+      "topics": []
+    },
+    {
+      "name": "-Assignment-1-and-2",
+      "url": "https://github.com/Aditya21005/-Assignment-1-and-2",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-04T23:06:40Z",
+      "topics": []
+    },
+    {
+      "name": "Gen-Ai-Assignment-1-and-2",
+      "url": "https://github.com/Aditya21005/Gen-Ai-Assignment-1-and-2",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-04T22:51:01Z",
+      "topics": []
+    },
+    {
+      "name": "Web-Scraper-Chatbot-System-",
+      "url": "https://github.com/Aditya21005/Web-Scraper-Chatbot-System-",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-03-05T09:59:57Z",
+      "topics": []
+    },
+    {
+      "name": "Frontend-Automated-Testing-Framework-",
+      "url": "https://github.com/Aditya21005/Frontend-Automated-Testing-Framework-",
+      "language": "TypeScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-03-05T09:43:39Z",
+      "topics": []
+    },
+    {
+      "name": "AI-Based-Art-Restoration-and-Authentication-",
+      "url": "https://github.com/Aditya21005/AI-Based-Art-Restoration-and-Authentication-",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-02-28T19:07:22Z",
+      "topics": []
+    },
+    {
+      "name": "Avrio",
+      "url": "https://github.com/Aditya21005/Avrio",
+      "language": "JavaScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-06-25T10:19:06Z",
+      "topics": []
+    },
+    {
+      "name": "Assignment",
+      "url": "https://github.com/Aditya21005/Assignment",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-06-24T08:43:22Z",
+      "topics": []
+    },
+    {
+      "name": "Avrio-Assignment",
+      "url": "https://github.com/Aditya21005/Avrio-Assignment",
+      "language": "JavaScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-06-24T08:22:11Z",
+      "topics": []
+    }
+  ]
+}

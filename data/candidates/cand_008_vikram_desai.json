@@ -1,0 +1,146 @@
+{
+  "id": "cand_008_vikram_desai",
+  "name": "Vikram Desai",
+  "resume_file": "230C2030089_Abhinav Singh.pdf",
+  "aliases": [
+    "Vikram D.",
+    "V. Desai"
+  ],
+  "email": "vikram.desai@example.com",
+  "current_title": "Full-Stack Developer",
+  "location": "Gurugram, India",
+  "handles": {
+    "github": "vikramdesai-dev",
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/vikram-desai"
+  },
+  "resume": {
+    "raw_text": "Vikram Desai\n♂¶ap-¶arker-altGurugram, India |♂phone+91-90000-00008 |✉vikram.desai@example.com |/githubGitHub |/linkedinLinkedIn |/gl⌢beDeveloper Portfolio\nSummary\nFull-stack developer and Computer Science undergraduate experienced in building and deploying end-to-end AI-powered web\napplications across React/TypeScript frontends, Python (FastAPI) and Node.js (Express) backends, and cloud infrastructure.\nShipped production systems spanning real-time dashboards, network monitoring engines, RAG-based chatbots, and speech\ntranslation platforms, using OpenAI APIs, LangChain, Pinecone, Whisper AI, MongoDB, and Docker. Comfortable owning a\nfeature from UI to API to deployment, with a strong foundation in system design, REST APIs, and scalable backend architecture.\nTechnical Skills\nFrontendReact.js, Vite, TypeScript, JavaScript, Recharts, Framer Motion, Responsive/Glassmorphism UI, REST\nIntegration\nBackend DevelopmentFastAPI, Node.js, Express.js, REST APIs, JWT Authentication, WebSockets\nAI & Machine Learn-\ning\nPython, Machine Learning, OpenAI API, Whisper AI, LangChain, Prompt Engineering, Semantic Search,\nVector Databases, RAG, Pinecone\nDatabasesMongoDB, MySQL, Pinecone\nCloud & DevOpsDocker, Git, GitHub, Linux, AWS CloudWatch, Netlify, Render\nLanguagesPython, JavaScript, TypeScript, Java, C++, Bash\nCore CSData Structures & Algorithms, OOP, Operating Systems, DBMS, Computer Networks, System Design\n•Developed machine learning models for classification, prediction, and computer vision applications.\n•Built a calorie detection system using Python and OpenCV, reducing manual estimation effort by 60%.\n•Automated preprocessing and feature engineering workflows using NumPy and Pandas, improving processing efficiency by 40%.\n•Collaborated on model evaluation, debugging, and deployment documentation for production readiness.\nProjects\nDPI Packet Sentinel — Full-Stack Network Monitoring Dashboard\nGitHub\nPython, Scapy, Node.js, Express, React, Vite, Recharts, Render, Netlify\n•Built a full-stack deep packet inspection system with a Python/Scapy sniffing engine, a Node.js/Express API, and a React/Vite\nreal-time dashboard.\n•Engineered end-to-end cloud sync between the local engine and a Render-hosted backend, applying network-level block rules in\nreal time with live health/threat indicators.\n•Implemented a CSV export pipeline for traffic logs and a REST API for managing IP/domain/app block rules, deployed on\nNetlify and Render.\nStudy Buddy AI — AI-Powered Study Assistant\nGitHub\nReact, Vite, TypeScript, FastAPI, Pinecone, Google Gemini API, PyMuPDF\n•Built a full-stack RAG study assistant that lets students query uploaded textbooks/notes with citation-backed, strictly grounded\nanswers.\n•Developed a FastAPI backend with PyMuPDF-based document ingestion and session-isolated Pinecone vector indexing, powered\nby Gemini models with automatic retries/failover.\n•Designed an interactive React/TypeScript frontend with auto-generated quizzes, flippable 3D flashcards, and a source/history\nsidebar.\nStreamSpeech — Multilingual AI Speech Translation Platform\nGitHub\nPython, FastAPI, React, TypeScript, Whisper, Google Translate API, gTTS, SQLite, Docker\n•Built a full-stack speech translation platform (Whisper ASR, Google Translate, gTTS) with a 6-stage pipeline across\nReact/TypeScript and async FastAPI, supporting 5 languages.\n•Engineered LRU + SHA-256 caching and non-blocking async processing, hitting ~2.7s average end-to-end latency on CPU.\n•Built a live analytics dashboard (SQLite) with sentiment analysis and latency charts; containerized the stack with Docker\nCompose.\nTED Bus — Full-Stack Travel & Community Platform\nGitHub\nMERN Stack, Express.js, MongoDB, React, Node.js, REST APIs, JWT Authentication, Render Deployment\n•Built and deployed a full-stack travel and community platform using the MERN stack with authentication, posts, comments,\nand multilingual support.\n•Developed secure RESTful APIs using Node.js, Express.js, MongoDB, and JWT authentication.\n•Implemented centralized API management, scalable backend architecture, and reusable service layers for efficient\nfrontend-backend communication.\n•Resolved deployment and database connectivity challenges across MongoDB Atlas and Render, enhancing engagement via\nresponsive UI design.\nEducation\nApex University 2023 – 2027\nB.Tech in Computer Science and Engineering\nGurugram, India\nRelevant Coursework:Operating Systems, Computer Networks, DBMS, OOP, System Design, DSA\nCertifications & Activities\n•Full Stack Development with AI— Professional Certificate View\n•IoT Security: Access Control & Network Security— CertNexus View\n•Led EIS Conference volunteer coordination and organized PitchFest entrepreneurship events.\n\nLinks: https://aurora-cyber-hud.netlify.app/ https://drive.google.com/file/d/1AauGjUKJbdFGPEvJP7h9yXXzQQvBuFPz/view?usp=sharing https://drive.google.com/file/d/1XMFnVkXTudSZql6h5XlFx9Na7GmYEPDI/view?usp=sharing https://github.com/vikramdesai-dev https://github.com/vikramdesai-dev/Dip-packets https://github.com/vikramdesai-dev/Stream-speech-Multilanguage https://github.com/vikramdesai-dev/study-buddy https://github.com/vikramdesai-dev/ted-bus https://www.linkedin.com/in/vikram-desai tel:+91-90000-00008",
+    "years_experience": null,
+    "claimed_skills": [
+      "React",
+      "TypeScript",
+      "Python",
+      "FastAPI",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Docker",
+      "AWS",
+      "LangChain",
+      "Pinecone",
+      "OpenAI API"
+    ],
+    "work_history": [],
+    "education": [
+      "Apex University, B.Tech in Computer Science and Engineering, 2023 – 2027"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2025,
+        "role": "Full-Stack Intern",
+        "stage_reached": "Technical Round 1",
+        "outcome": "Rejected",
+        "feedback": "Strong React and TypeScript. FastAPI depth good. Struggled with database indexing questions."
+      },
+      {
+        "year": 2026,
+        "role": "SDE Intern",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [
+      {
+        "title": "Network Monitoring Dashboard",
+        "stack": [
+          "React",
+          "TypeScript",
+          "FastAPI",
+          "WebSockets"
+        ],
+        "description": "Real-time network health dashboard with alerting"
+      }
+    ],
+    "recruiter_notes": [
+      "Re-applied after 2025 rejection; portfolio noticeably stronger"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "React",
+      "assertion": "Built interactive React/TypeScript frontends and real-time dashboards for multiple projects including DPI Packet Sentinel and Study Buddy AI.",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "TypeScript",
+      "assertion": "Used TypeScript in the frontend of Study Buddy AI and StreamSpeech multilingual translation platform.",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "Python",
+      "assertion": "Developed Python and FastAPI backends, packet sniffing engines with Scapy, and machine learning models.",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "FastAPI",
+      "assertion": "Developed a FastAPI backend with PyMuPDF-based document ingestion and session-isolated Pinecone vector indexing for Study Buddy AI.",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "Node.js",
+      "assertion": "Built Node.js and Express APIs for DPI Packet Sentinel and TED Bus travel platform.",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "Express",
+      "assertion": "Developed secure RESTful APIs using Node.js, Express.js, MongoDB, and JWT authentication for TED Bus.",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "MongoDB",
+      "assertion": "Utilized MongoDB Atlas with Express and Node.js for data persistence in the TED Bus platform.",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "Docker",
+      "assertion": "Containerized the StreamSpeech platform stack using Docker Compose.",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "AWS",
+      "assertion": "Experienced with AWS CloudWatch as part of cloud and DevOps tooling.",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "LangChain",
+      "assertion": "Experienced in building RAG-based chatbots and web applications using LangChain, OpenAI APIs, and Pinecone.",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "Pinecone",
+      "assertion": "Implemented session-isolated Pinecone vector indexing for the Study Buddy AI RAG study assistant.",
+      "source": "resume"
+    },
+    {
+      "id": "c12",
+      "skill": "OpenAI API",
+      "assertion": "Shipped production systems and AI-powered applications utilizing OpenAI APIs.",
+      "source": "resume"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+.env
+.cognee_system/
+.cognee_data/
+venv/
+.venv/
+__pycache__/
+*.pyc
+frontend/.env.local

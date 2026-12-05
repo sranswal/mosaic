@@ -1,0 +1,12 @@
+Backend Engineer II
+
+We are hiring a Backend Engineer II to own high-throughput services.
+
+Requirements:
+- 4+ years of backend development in Python or Go
+- Strong understanding of distributed systems and system design at scale
+- Hands-on experience with AWS (EC2, Lambda, S3) and infrastructure as code
+- Proficiency with PostgreSQL, including query optimisation
+- Experience with Docker and Kubernetes in production
+- Familiarity with message queues (Kafka, Redis Streams)
+- CI/CD ownership (GitHub Actions or similar)

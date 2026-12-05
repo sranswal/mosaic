@@ -1,0 +1,9 @@
+{
+  "job_id": "JOB-1050",
+  "title": "AI Engineer (GenAI / Agents)",
+  "department": "Applied AI",
+  "location": "Remote",
+  "status": "Open",
+  "posted": "2026-09-10",
+  "jd_text": "AI Engineer (GenAI / Agents)\n\nBuild LLM-powered features and agentic workflows for our platform.\n\nRequirements:\n- Strong Python; experience shipping production services (Flask/FastAPI)\n- Hands-on with LLM application frameworks (LangChain, LangGraph) and prompt engineering\n- Retrieval-augmented generation: embeddings, vector stores, evaluation\n- Multi-agent or tool-calling systems in production\n- Docker and cloud deployment (AWS or Azure)\n- Solid JavaScript for lightweight UI integration\n- Familiarity with ML fundamentals (scikit-learn, NLP)"
+}

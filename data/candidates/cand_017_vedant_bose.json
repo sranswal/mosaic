@@ -1,0 +1,136 @@
+{
+  "id": "cand_017_vedant_bose",
+  "name": "Vedant Bose",
+  "resume_file": "230C2030324_Aditya Chawla.pdf",
+  "aliases": [
+    "Vedant B.",
+    "V. Bose"
+  ],
+  "email": "vedant.bose@example.com",
+  "current_title": "SDE Intern",
+  "location": "Gurugram, Haryana",
+  "handles": {
+    "github": "vedantbose-dev",
+    "leetcode": null,
+    "linkedin_url": "https://www.linkedin.com/in/vedant-bose"
+  },
+  "resume": {
+    "raw_text": "Vedant Bose\n+91-90000-00017 | vedant.bose@example.com | LinkedIn | GitHub\nEducation\nApex University Gurugram, Haryana\nBachelor of Technology in Computer Science — CGPA: 8.34/10.0 Aug. 2023 – Present\nTechnical Skills\nLanguages: C++, Python, Java, SQL , JavaScript, HTML/CSS\nF rameworks: React, Node.js, Flask , FastAPI , Next.js\nDeveloper T ools: Git, Docker, Google Cloud Platform, VS Code, Postman\nAI Libraries and Integrations : Pandas, NumPy, Matplotlib , HuggingFace Transformers , Op enCV , PyTorch\nExperience\nApex IT Services June 2025 – AugUniSys Tech 2025\nSDE INTERN Gurugram, Haryana\n• Deployed and managed applications on Microsoft Azure, arch itecting scalable infrastructure and automated Azure\nDevOps CI/CD pipelines, reducing release cycles by 40%.\n• Conﬁgured enterprise cloud infrastructure for the Adani Gr oup, supporting 1,000+ internal users and streamlining\nenvironment provisioning by 30%\nNeuralCore Labs Dec 2025 - Feb 2026\nData Scientist Intern Remote\n• Co-engineered RAG LLM Optima using FastAPI and React 18 for p roduction deployment.\n• Collaborated with the founder on technical research and cod e enhancements, currently transitioning to the\ndevelopment of the production-ready system for upcoming ph ases.\nProjects\nCodeJanitor | Python, LangGraph, Docker, FastAPI, ChromaDB, Next.js | Deployed Link | Demo Video\n• Engineered autonomous security remediation agent using La ngChain, FastAPI, and Docker, reducing vulnerability\ndetection-to-ﬁx time by 85% through automated repository s canning, exploit veriﬁcation, and pull request\ngeneration.\n• Developed a Graph RAG system using ChromaDB and AST parsing t o map repository dependencies, reducing AI\nhallucination rates by providing precise context.\n• Implemented network-isolated Docker sandbox executing Re d Team exploit scripts across 9 vulnerability categories\nwith iterative reasoning (3-attempt retry with failure mem ory), containing 50+ generated exploits with zero host\ncontamination.\nSightGuide | Python, YOLOv11, OpenCV, PyTorch, Depth Anything V2, Anthr opic API | Demo Video\n• Architected and trained a four-model perception stack (obj ect detection, road segmentation, pothole detection, and\nmonocular depth estimation) on Indian-domain datasets (6, 400+ images, 14 object classes), achieving 86% vehicle\nrecall, 0.921 road segmentation recall, and 0.832 pothole r ecall (0.896 mAP@50) through deterministic multi-model\nfusion.\n• Implemented a two-speed perception pipeline combining a de terministic safety engine for real-time\nSTOP/VEER/PROCEED decisions with a Claude-powered Vision Language Model that generates contextual\nnavigation guidance while enforcing a safety-ﬁrst policy w here AI explanations can only escalate, never reduce, the\npredicted danger level.\n• Designed an event consolidation and anti-chatter framewor k using canonical-hash grouping, step-drop thresholds,\nand temporal ﬁltering, reducing 51 raw event triggers to ∼ 6 meaningful announcements and stabilizing 231\nframe-level decisions into only 5 spoken outputs (46 × reduction), enabling reliable real-world pedestrian navi gation.\n\nLinks: http://143.110.255.103:3000 https://github.com/vedantbose-dev https://www.linkedin.com/in/vedant-bose https://www.youtube.com/watch?v=LwvlC_jxezQ https://www.youtube.com/watch?v=hKggrSrdvHg",
+    "years_experience": null,
+    "claimed_skills": [
+      "C++",
+      "Python",
+      "Java",
+      "SQL",
+      "React",
+      "Node.js",
+      "FastAPI",
+      "Docker",
+      "PyTorch",
+      "OpenCV",
+      "Microsoft Azure"
+    ],
+    "work_history": [
+      {
+        "company": "Apex IT Services",
+        "title": "SDE INTERN",
+        "start": "2025-06",
+        "end": "2025-08",
+        "summary": "Deployed applications on Microsoft Azure, architecting scalable infrastructure and automated Azure DevOps CI/CD pipelines. Configured enterprise cloud infrastructure for the Adani Group."
+      },
+      {
+        "company": "NeuralCore Labs",
+        "title": "Data Scientist Intern",
+        "start": "2025-12",
+        "end": "2026-02",
+        "summary": "Co-engineered RAG LLM Optima using FastAPI and React 18 for production deployment. Collaborated with the founder on technical research and code enhancements."
+      }
+    ],
+    "education": [
+      "Bachelor of Technology in Computer Science, Apex University Gurugram, Haryana"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2026,
+        "role": "SDE Intern",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [],
+    "recruiter_notes": [
+      "Apex University campus drive 2026 (batch of 2027)"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "C++",
+      "assertion": "Listed under Languages in technical skills for Apex University student Vedant Bose",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "Python",
+      "assertion": "Used Python in the CodeJanitor project and SightGuide project for backend and agent development",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "Java",
+      "assertion": "Listed under Languages in technical skills for Apex University student Vedant Bose",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "SQL",
+      "assertion": "Listed under Languages in technical skills for Apex University student Vedant Bose",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "React",
+      "assertion": "Co-engineered RAG LLM Optima using React 18 for production deployment at NeuralCore Labs",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "Node.js",
+      "assertion": "Listed under Frameworks in technical skills for Apex University student Vedant Bose",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "FastAPI",
+      "assertion": "Co-engineered RAG LLM Optima using FastAPI and engineered autonomous security remediation agent using FastAPI",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "Docker",
+      "assertion": "Engineered autonomous security remediation agent using Docker and implemented network-isolated Docker sandbox",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "PyTorch",
+      "assertion": "Architected and trained a four-model perception stack in the SightGuide project using PyTorch",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "OpenCV",
+      "assertion": "Listed under AI Libraries and Integrations and used in the SightGuide project",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "Microsoft Azure",
+      "assertion": "Deployed and managed applications on Microsoft Azure and architected scalable infrastructure as an SDE Intern at Apex IT Services",
+      "source": "resume"
+    }
+  ]
+}

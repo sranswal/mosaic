@@ -1,0 +1,376 @@
+{
+  "available": true,
+  "fetched_at": "2026-09-19T09:34:20.435841+00:00",
+  "username": "aadi230763",
+  "profile_url": "https://github.com/aadi230763",
+  "name": "Aditya Chawla",
+  "bio": "Keen Coder",
+  "company": null,
+  "location": null,
+  "followers": 5,
+  "public_repos": 35,
+  "created_at": "2024-03-14T19:13:12Z",
+  "repos": 30,
+  "forks": 5,
+  "languages": {
+    "Python": 0.922,
+    "TypeScript": 0.05,
+    "C": 0.011,
+    "Cython": 0.003,
+    "Swift": 0.003,
+    "C++": 0.002,
+    "Java": 0.001,
+    "JavaScript": 0.001,
+    "CSS": 0.001,
+    "Fortran": 0.001,
+    "HTML": 0.001,
+    "PowerShell": 0.001
+  },
+  "last_commit": "2026-09-09T20:41:48Z",
+  "notable_repos": [
+    {
+      "name": "dealFlow360",
+      "url": "https://github.com/aadi230763/dealFlow360",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-09-09T20:41:48Z",
+      "topics": []
+    },
+    {
+      "name": "AssetFlow",
+      "url": "https://github.com/aadi230763/AssetFlow",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-07-22T17:06:17Z",
+      "topics": []
+    },
+    {
+      "name": "odooProject",
+      "url": "https://github.com/aadi230763/odooProject",
+      "language": "TypeScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-07-12T12:40:54Z",
+      "topics": []
+    },
+    {
+      "name": "aadi230763",
+      "url": "https://github.com/aadi230763/aadi230763",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-07-06T22:07:15Z",
+      "topics": []
+    },
+    {
+      "name": "Testing",
+      "url": "https://github.com/aadi230763/Testing",
+      "language": "C",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-25T17:42:38Z",
+      "topics": []
+    },
+    {
+      "name": "CodingAssistant",
+      "url": "https://github.com/aadi230763/CodingAssistant",
+      "language": "TypeScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-02-20T09:07:22Z",
+      "topics": []
+    },
+    {
+      "name": "Portfolio_V1",
+      "url": "https://github.com/aadi230763/Portfolio_V1",
+      "language": "TypeScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-02-01T10:59:35Z",
+      "topics": []
+    },
+    {
+      "name": "LLMQueryKB",
+      "url": "https://github.com/aadi230763/LLMQueryKB",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-01-22T15:22:19Z",
+      "topics": []
+    }
+  ],
+  "all_repos": [
+    {
+      "name": "dealFlow360",
+      "url": "https://github.com/aadi230763/dealFlow360",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-09-09T20:41:48Z",
+      "topics": []
+    },
+    {
+      "name": "AssetFlow",
+      "url": "https://github.com/aadi230763/AssetFlow",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-07-22T17:06:17Z",
+      "topics": []
+    },
+    {
+      "name": "odooProject",
+      "url": "https://github.com/aadi230763/odooProject",
+      "language": "TypeScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-07-12T12:40:54Z",
+      "topics": []
+    },
+    {
+      "name": "aadi230763",
+      "url": "https://github.com/aadi230763/aadi230763",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-07-06T22:07:15Z",
+      "topics": []
+    },
+    {
+      "name": "Testing",
+      "url": "https://github.com/aadi230763/Testing",
+      "language": "C",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-04-25T17:42:38Z",
+      "topics": []
+    },
+    {
+      "name": "CodingAssistant",
+      "url": "https://github.com/aadi230763/CodingAssistant",
+      "language": "TypeScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-02-20T09:07:22Z",
+      "topics": []
+    },
+    {
+      "name": "Portfolio_V1",
+      "url": "https://github.com/aadi230763/Portfolio_V1",
+      "language": "TypeScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-02-01T10:59:35Z",
+      "topics": []
+    },
+    {
+      "name": "LLMQueryKB",
+      "url": "https://github.com/aadi230763/LLMQueryKB",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-01-22T15:22:19Z",
+      "topics": []
+    },
+    {
+      "name": "VisionAssistant",
+      "url": "https://github.com/aadi230763/VisionAssistant",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2026-01-01T09:29:10Z",
+      "topics": []
+    },
+    {
+      "name": "mental_health_predictor",
+      "url": "https://github.com/aadi230763/mental_health_predictor",
+      "language": "HTML",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-12-06T01:59:42Z",
+      "topics": []
+    },
+    {
+      "name": "Culture-Circle",
+      "url": "https://github.com/aadi230763/Culture-Circle",
+      "language": "TypeScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-12-06T01:44:22Z",
+      "topics": []
+    },
+    {
+      "name": "document_analysis",
+      "url": "https://github.com/aadi230763/document_analysis",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-08-02T15:40:08Z",
+      "topics": []
+    },
+    {
+      "name": "bajaj_doc_summ",
+      "url": "https://github.com/aadi230763/bajaj_doc_summ",
+      "language": "Python",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-07-28T18:31:36Z",
+      "topics": []
+    },
+    {
+      "name": "MAD_Assignment",
+      "url": "https://github.com/aadi230763/MAD_Assignment",
+      "language": "Java",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-04-11T16:04:30Z",
+      "topics": []
+    },
+    {
+      "name": "AndroidAssignment",
+      "url": "https://github.com/aadi230763/AndroidAssignment",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-03-29T07:54:58Z",
+      "topics": []
+    },
+    {
+      "name": "Faculty",
+      "url": "https://github.com/aadi230763/Faculty",
+      "language": "TypeScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-03-12T10:00:45Z",
+      "topics": []
+    },
+    {
+      "name": "PopUpScreen-and-BlockedList",
+      "url": "https://github.com/aadi230763/PopUpScreen-and-BlockedList",
+      "language": "Swift",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-01-30T12:23:37Z",
+      "topics": []
+    },
+    {
+      "name": "InteernshalaReview",
+      "url": "https://github.com/aadi230763/InteernshalaReview",
+      "language": "TypeScript",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-01-23T14:55:23Z",
+      "topics": []
+    },
+    {
+      "name": "ScreenTaskusingUIKit",
+      "url": "https://github.com/aadi230763/ScreenTaskusingUIKit",
+      "language": "Swift",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-01-23T10:13:46Z",
+      "topics": []
+    },
+    {
+      "name": "ScreenTasks",
+      "url": "https://github.com/aadi230763/ScreenTasks",
+      "language": "Swift",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-01-21T15:52:06Z",
+      "topics": []
+    },
+    {
+      "name": "AdityaChawlaiOSAppScreens",
+      "url": "https://github.com/aadi230763/AdityaChawlaiOSAppScreens",
+      "language": "Swift",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-01-15T13:49:56Z",
+      "topics": []
+    },
+    {
+      "name": "Light-Dark-Mode-Screen",
+      "url": "https://github.com/aadi230763/Light-Dark-Mode-Screen",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-01-15T12:46:13Z",
+      "topics": []
+    },
+    {
+      "name": "FAQ-Screen",
+      "url": "https://github.com/aadi230763/FAQ-Screen",
+      "language": "Swift",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-01-15T12:40:44Z",
+      "topics": []
+    },
+    {
+      "name": "EcoEmpower",
+      "url": "https://github.com/aadi230763/EcoEmpower",
+      "language": "CSS",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-01-14T11:22:10Z",
+      "topics": []
+    },
+    {
+      "name": "TheWeatherApp",
+      "url": "https://github.com/aadi230763/TheWeatherApp",
+      "language": "Swift",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2025-01-14T09:42:23Z",
+      "topics": []
+    },
+    {
+      "name": "MediGuid.ecom",
+      "url": "https://github.com/aadi230763/MediGuid.ecom",
+      "language": "HTML",
+      "stars": 0,
+      "description": "It is a website which basically gives the information about different medicines of different categories and is helpful for finding nearby hospitals and booking appointment with the doctors.",
+      "pushed_at": "2024-12-31T08:33:41Z",
+      "topics": []
+    },
+    {
+      "name": "IndiFusion",
+      "url": "https://github.com/aadi230763/IndiFusion",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2024-12-27T07:30:24Z",
+      "topics": []
+    },
+    {
+      "name": "html-portfol",
+      "url": "https://github.com/aadi230763/html-portfol",
+      "language": "HTML",
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2024-06-10T20:01:29Z",
+      "topics": []
+    },
+    {
+      "name": "html-portfolio",
+      "url": "https://github.com/aadi230763/html-portfolio",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2024-06-10T18:12:24Z",
+      "topics": []
+    },
+    {
+      "name": "Hacktivators",
+      "url": "https://github.com/aadi230763/Hacktivators",
+      "language": null,
+      "stars": 0,
+      "description": "",
+      "pushed_at": "2024-03-14T19:19:23Z",
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "cand_018_harsh_tiwari",
+  "name": "Harsh Tiwari",
+  "resume_file": "230C2030369_Aakash Gulia.pdf",
+  "aliases": [
+    "Harsh T.",
+    "H. Tiwari"
+  ],
+  "email": "harsh.tiwari@example.com",
+  "current_title": "B.Tech CSE Student",
+  "location": "Jhajjar, Haryana",
+  "handles": {
+    "github": null,
+    "leetcode": null,
+    "linkedin_url": null
+  },
+  "resume": {
+    "raw_text": "Harsh Tiwari \nB.Tech — CSE 2023- 2027 | Apex University \n+91-90000-00018 | harsh.tiwari@example.com | Jhajjar, Haryana \nEDUCATION \nBachelor of Technology, CSE 2023 – Present \nApex University, Gurugram | CGPA: 6.91 / 10.00 \nSenior Secondary (12th) — CBSE 2022 \nRaman Apex Vidya Mandir, Sidhrawali | 94.8% \nSecondary (10th) — CBSE 2020 \nRaman Apex Vidya Mandir, Sidhrawali | 93% \nSKILLS \nProgramming Languages: Python, C++, Java, JavaScript, R, SQL \nFrameworks & Libraries: React, Next.js, Node.js, FastAPI, Flask, PyTorch, TensorFlow, OpenCV, Flutter \nDatabases & Tools: MongoDB, Firebase, MySQL, Git, VS Code, Google Colab, Jupyter \nConcepts: REST APIs, Deep Learning, Multi-Agent AI, OOP, System Design Basics \nINTERNSHIP / TRAINING \nMetricPoint (Summer Intern) Jun \n2025 – Jul 2025 \nAfter 4th Semester \n• Designed an Insurance Model Forecaster predicting optimal insurance plans based on user wealth and health data. \n• Gained hands-on exposure to insurance domain workflows, data modeling, and business analytics. \n• Developed web interfaces and contributed to data-related projects using HTML, CSS, JavaScript, and SQL. \nPROJECTS \nAI-Powered Mock Interview System \nTech: React/Next.js, Node.js, Python, FastAPI, MongoDB, OpenAI/Gemini API, Speech-to-Text \n• Built full-stack real-time mock interview platform supporting voice and text-based interview practice. \n• Integrated OpenAI/Gemini APIs for intelligent, context-aware interview questions and resume gap analysis. \n• Implemented company-specific question pipelines for Amazon, TCS, and Google with dynamic generation. \nAI Chatbot for Farmers — Plant Disease Detection \nTech: Python, PyTorch, FastAPI, Groq API, CNN, Vision Transformers \n• Solo-built end-to-end chatbot enabling plant disease detection via leaf image uploads. \n• Implemented CNN & Vision Transformer (ViT) models for disease classification; integrated Groq API for region-specific \ntreatment advice. \nAI Finance Manager — Personal Finance Advisor \nTech: Python, Streamlit, Groq API, Multi-Agent AI, MongoDB, Pandas, NumPy \n• Built multi-agent AI system that analyzes user expenditure files and delivers personalized saving and investment \nrecommendations. \n• Developed interactive Streamlit dashboard for uploading expenses, chatting with AI, and visualizing spending trends. \nBlood Hub — Blood Donor-Recipient App \nTech: Flutter/React Native, Firebase, Google Maps API \n• Co-developed mobile app connecting blood donors and recipients with location-based search and real-time notifications. \nACHIEVEMENTS & RESPONSIBILITIES \n• Active contributor to SCI-MAT (coding club), Social Media Club, and Photography Club; demonstrated leadership and \nteamwork. \n• Organized and managed university-level events with successful outcomes. \n• Represented college and school in sports at an esteemed level across multiple events.",
+    "years_experience": null,
+    "claimed_skills": [
+      "Python",
+      "C++",
+      "Java",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "FastAPI",
+      "PyTorch",
+      "TensorFlow",
+      "MongoDB",
+      "MySQL",
+      "Flutter"
+    ],
+    "work_history": [
+      {
+        "company": "MetricPoint",
+        "title": "Summer Intern",
+        "start": "2025-06",
+        "end": "2025-07",
+        "summary": "Designed an Insurance Model Forecaster predicting optimal plans, contributed to data-related projects, and developed web interfaces using HTML, CSS, JavaScript, and SQL."
+      }
+    ],
+    "education": [
+      "Bachelor of Technology, CSE, Apex University, Gurugram (2023 – Present)",
+      "Senior Secondary (12th), Raman Apex Vidya Mandir, Sidhrawali (2022)",
+      "Secondary (10th), Raman Apex Vidya Mandir, Sidhrawali (2020)"
+    ]
+  },
+  "platform": {
+    "applications": [
+      {
+        "year": 2026,
+        "role": "SDE Intern",
+        "stage_reached": "Screening",
+        "outcome": "In Progress",
+        "feedback": null
+      }
+    ],
+    "projects": [],
+    "recruiter_notes": [
+      "Apex University campus drive 2026 (batch of 2027)"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "skill": "Python",
+      "assertion": "Developed AI-Powered Mock Interview System using Python and FastAPI",
+      "source": "resume"
+    },
+    {
+      "id": "c2",
+      "skill": "JavaScript",
+      "assertion": "Created web interfaces with HTML, CSS, and JavaScript during the MetricPoint summer internship",
+      "source": "resume"
+    },
+    {
+      "id": "c3",
+      "skill": "React",
+      "assertion": "Built a full‑stack real‑time mock interview platform using React/Next.js",
+      "source": "resume"
+    },
+    {
+      "id": "c4",
+      "skill": "Node.js",
+      "assertion": "Implemented the backend of the AI‑Powered Mock Interview System with Node.js",
+      "source": "resume"
+    },
+    {
+      "id": "c5",
+      "skill": "FastAPI",
+      "assertion": "Used FastAPI to serve APIs for the AI‑Powered Mock Interview System and the AI Chatbot for Farmers",
+      "source": "resume"
+    },
+    {
+      "id": "c6",
+      "skill": "PyTorch",
+      "assertion": "Trained CNN and Vision Transformer models with PyTorch for plant disease detection in the AI Chatbot for Farmers",
+      "source": "resume"
+    },
+    {
+      "id": "c7",
+      "skill": "MongoDB",
+      "assertion": "Stored interview data in MongoDB for the AI‑Powered Mock Interview System",
+      "source": "resume"
+    },
+    {
+      "id": "c8",
+      "skill": "MySQL",
+      "assertion": "Worked with SQL (MySQL) on data‑related projects during the MetricPoint internship",
+      "source": "resume"
+    },
+    {
+      "id": "c9",
+      "skill": "Flutter",
+      "assertion": "Co‑developed the Blood Hub mobile app using Flutter/React Native",
+      "source": "resume"
+    },
+    {
+      "id": "c10",
+      "skill": "C++",
+      "assertion": "Lists C++ on resume",
+      "source": "resume"
+    },
+    {
+      "id": "c11",
+      "skill": "Java",
+      "assertion": "Lists Java on resume",
+      "source": "resume"
+    },
+    {
+      "id": "c12",
+      "skill": "TensorFlow",
+      "assertion": "Lists TensorFlow on resume",
+      "source": "resume"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "JOB-2103",
+  "title": "GenAI Engineer Intern — Agents & RAG",
+  "department": "Applied AI",
+  "location": "Remote",
+  "status": "Open",
+  "posted": "2026-09-16",
+  "jd_text": "GenAI Engineer Intern — Agents & RAG (6 months)\n\nPrototype LLM-powered features: retrieval-augmented assistants, tool-calling agents, structured extraction.\n\nRequirements:\n- Python; FastAPI or Flask for serving\n- LangChain or LangGraph; OpenAI API (or equivalent) with prompt engineering\n- Retrieval-augmented generation: embeddings, vector stores, chunking, evaluation\n- Agentic / multi-agent workflows with tool calling; Pydantic for structured outputs\n- Node.js or React for lightweight demo UIs\n- Docker; deploying to a cloud provider (AWS, GCP or Azure)\n- Shipped at least one LLM project end-to-end (GitHub link expected)"
+}

@@ -1,0 +1,57 @@
+# Render Blueprint — deploys the FastAPI backend and the Vite frontend.
+# Dashboard → New → Blueprint → pick this repo. Fill the sync:false secrets when prompted.
+services:
+  - type: web
+    name: mosaic-api
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.3
+      - key: CONTEXT_ENGINE
+        value: direct            # cognee runs at seed time locally; prod reads the finished graph from Neo4j
+      - key: OLLAMA_ENABLED
+        value: "false"           # no local model on Render; chain is Gemini → Groq
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
+      - key: GITHUB_TOKEN
+        sync: false
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: GRAPH_DATABASE_PROVIDER
+        value: neo4j
+      - key: GRAPH_DATABASE_URL
+        sync: false
+      - key: GRAPH_DATABASE_NAME
+        value: neo4j
+      - key: GRAPH_DATABASE_USERNAME
+        value: neo4j
+      - key: GRAPH_DATABASE_PASSWORD
+        sync: false
+
+  - type: web
+    name: mosaic
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_BASE
+        fromService:
+          type: web
+          name: mosaic-api
+          envVarKey: RENDER_EXTERNAL_URL
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
